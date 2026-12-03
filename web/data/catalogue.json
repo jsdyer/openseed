@@ -1,42 +1,42 @@
 {
   "schema": "openseed.v1",
-  "checked_at": "2026-12-03T12:23:40.688475Z",
+  "checked_at": "2026-12-03T12:41:16.842896Z",
   "sources": [
     {
       "id": "arch",
       "state": "ok",
       "items": 1,
-      "checked_at": "2026-12-03T12:23:40.688475Z"
+      "checked_at": "2026-12-03T12:41:16.842896Z"
     },
     {
       "id": "archive",
       "state": "ok",
       "items": 5,
-      "checked_at": "2026-12-03T12:23:40.688475Z"
+      "checked_at": "2026-12-03T12:41:16.842896Z"
     },
     {
       "id": "debian-amd64",
       "state": "ok",
       "items": 3,
-      "checked_at": "2026-12-03T12:23:40.688475Z"
+      "checked_at": "2026-12-03T12:41:16.842896Z"
     },
     {
       "id": "debian-arm64",
       "state": "ok",
       "items": 1,
-      "checked_at": "2026-12-03T12:23:40.688475Z"
+      "checked_at": "2026-12-03T12:41:16.842896Z"
     },
     {
       "id": "ubuntu-lts",
       "state": "ok",
       "items": 4,
-      "checked_at": "2026-12-03T12:23:40.688475Z"
+      "checked_at": "2026-12-03T12:41:16.842896Z"
     },
     {
       "id": "zenodo",
       "state": "ok",
       "items": 12,
-      "checked_at": "2026-12-03T12:23:40.688475Z"
+      "checked_at": "2026-12-03T12:41:16.842896Z"
     }
   ],
   "items": [
@@ -71,8 +71,8 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/BigBuckBunny_328",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "68ab7e0045144c33878900df2c5cac0a2ec2dc5b",
       "file_count": 6,
       "availability": "available",
@@ -89,7 +89,7 @@
       "description": "Set at the 1956 General Motors Motorama, this is one of the key Populuxe films of the 1950s, showing futuristic dream cars and Frigidaire's \"Kitchen of the Future.\"",
       "download_url": "https://archive.org/download/Designfo1956/Designfo1956_archive.torrent",
       "download_kind": "torrent",
-      "size_bytes": 564838207,
+      "size_bytes": null,
       "license_label": "licenses/publicdomain",
       "license_url": "https://creativecommons.org/licenses/publicdomain/",
       "checksums": [
@@ -120,13 +120,11 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/Designfo1956",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
-      "infohash": "2945470224d479efe92fe4aceb663d88b9141250",
-      "file_count": 17,
-      "availability": "available",
-      "http_status": 200,
-      "error": null
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
+      "availability": "unavailable",
+      "http_status": 500,
+      "error": "HTTP 500"
     },
     {
       "id": "ia:DuckandC1951",
@@ -169,8 +167,8 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/DuckandC1951",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "14680b9d2dc2332852c45d4cbc5ea34c2f1c8797",
       "file_count": 23,
       "availability": "available",
@@ -218,8 +216,8 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/ElephantsDream",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "acb47ba3958759fdf09f36eeb80fe51c45c1abc9",
       "file_count": 134,
       "availability": "available",
@@ -262,8 +260,8 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/Sintel",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "5301d943b64fa79bc6e1ab36fae18dec67995bfb",
       "file_count": 12,
       "availability": "available",
@@ -291,8 +289,8 @@
           "file": "archlinux-2026.12.01-x86_64.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "183b68f910ff6d73eaac7e06d65042324b09c413",
       "file_count": 1,
       "availability": "available",
@@ -320,8 +318,8 @@
           "file": "debian-13.8.0-amd64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "e75a1a6b922815d64cfa9b8904208d3a85143495",
       "file_count": 1,
       "availability": "available",
@@ -349,8 +347,8 @@
           "file": "debian-13.8.0-arm64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "44f71fbaab6c1d4293944613b83e93da21e7a92e",
       "file_count": 1,
       "availability": "available",
@@ -378,8 +376,8 @@
           "file": "debian-edu-13.8.0-amd64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "3b7bb520cfe58d8d1254c7c1eb1a89970d50b9cb",
       "file_count": 1,
       "availability": "available",
@@ -407,8 +405,8 @@
           "file": "debian-mac-13.8.0-amd64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "e65adb81c4598503c45376251b1d935757c3b21a",
       "file_count": 1,
       "availability": "available",
@@ -436,8 +434,8 @@
           "file": "ubuntu-26.04-desktop-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "dafc8c076ca2f3ed376eeae7c76a0d6be2415c45",
       "file_count": 1,
       "availability": "available",
@@ -465,8 +463,8 @@
           "file": "ubuntu-26.04-live-server-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "e1fc140a6391357fa1cf08ddb70274f9c05eb88b",
       "file_count": 1,
       "availability": "available",
@@ -494,8 +492,8 @@
           "file": "ubuntu-26.04.1-desktop-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "5b1e0d988fc7a0c9e99bd852071681a59974b39f",
       "file_count": 1,
       "availability": "available",
@@ -523,8 +521,8 @@
           "file": "ubuntu-26.04.1-live-server-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "infohash": "e4f19cf636409b72571766c2ae89c98fc21a109d",
       "file_count": 1,
       "availability": "available",
@@ -555,8 +553,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/11237258",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -585,8 +583,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/7719717",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -615,8 +613,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/17602505",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -645,8 +643,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/17593298",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -675,8 +673,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/6962685",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -705,8 +703,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/7142456",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -735,8 +733,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/14738271",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -765,8 +763,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/17988559",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -795,8 +793,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/4265393",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -825,8 +823,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/7468367",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -855,8 +853,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/3715549",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -885,8 +883,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/3908291",
-      "checked_at": "2026-12-03T12:23:40.688475Z",
-      "metadata_checked_at": "2026-12-03T12:23:40.688475Z",
+      "checked_at": "2026-12-03T12:41:16.842896Z",
+      "metadata_checked_at": "2026-12-03T12:41:16.842896Z",
       "availability": "available",
       "http_status": 206,
       "error": null
