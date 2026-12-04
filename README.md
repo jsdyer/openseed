@@ -1,22 +1,23 @@
 # Open Seed
 
-[Browse Open Seed](https://coolcode.ca/openseed/) to find official Linux torrents, openly licensed archive films and downloadable research data with source provenance and dated availability checks.
+[Browse Open Seed](https://coolcode.ca/openseed/) to find the Canadian source files behind CoolCode, official Linux torrents, openly licensed archive films and downloadable research data with source provenance and dated availability checks.
 
 <!-- coolcode:guide -->
-Search Debian and choose Linux to find official installer torrents, or browse Archive media and Research data. “Available” means the small torrent was parsed or the first byte of the selected data file responded at the shown time. It does not mean the whole payload was downloaded or that seeders are currently online. Check the licence and publisher’s checksum before use.
+Try Price Atlas to get the original grocery table and open the price charts side by side. Browse Debian live desktops or vintage films, then pick a connection speed to estimate how long a download could take. Torrent checks cover metadata. Actual transfer time depends on the connection and available peers.
 <!-- /coolcode:guide -->
 
 ## Sources and interpretation
 
-- Official Ubuntu LTS release folders, Debian current amd64/arm64 torrent directories and the Arch download page. The collector discovers current torrent filenames from these pages; it does not guess versioned download paths. Linux distributions contain individually licensed packages and some installers include separately licensed firmware.
+- Canadian data pairs each publisher download with the corresponding CoolCode explorer. Statistics Canada supplies whole tables under the [Statistics Canada Open Licence](https://www.statcan.gc.ca/en/terms-conditions/open-licence). Municipal records come from the City of Calgary and Edmonton Arts Council via City of Edmonton Open Data. See the terms on each card. Artwork rights remain separate. A tool can filter or transform the table and may use another edition.
+- Official Ubuntu LTS release folders and desktop flavours, Debian current amd64/arm64 net installers, amd64 DVD and live desktop torrent directories and the Arch download page. The collector discovers current torrent filenames from these pages; it does not guess versioned download paths. Linux distributions contain individually licensed packages and some installers include separately licensed firmware.
 - Internet Archive metadata for configured films. Only explicit public-domain, CC BY or CC BY-SA licence URLs are admitted. The uploader supplies the licence; Open Seed is not a rights clearance service. Torrent payload totals may include multiple encodings and metadata files.
-- Zenodo public research records found by configured searches, filtered to open-access datasets with allowlisted licences. The card selects the smallest file from each record for a lightweight entry point, displays its filename/size/checksum, and separately shows the full record's size and file count. The source page provides all files and citations.
+- Zenodo public research records found by configured searches, filtered to open-access datasets with allowlisted licences. Queries contribute in rotation up to the shared limit. The card selects the smallest file from each record for a lightweight entry point, displays its filename/size/checksum, and separately shows the full record's size and file count. The source page provides all files and citations.
 
 This is not a full catalogue or a recommendation to execute software. There are no embedded torrent clients, seeding, magnet auto-launches, invented live seeder counts or unlicensed-media searches. Academic Torrents was investigated but its feed was unavailable from the collection environment; it is not represented as verified data.
 
 ## Verification and scheduling
 
-**Browser tool · Check and publish** runs daily at **10:17 UTC** and on manual dispatch. A bounded GET parses each small torrent (maximum 4 MB). A research-file check sends `Range: bytes=0-0`, reads at most one byte and closes the response even if the server ignores Range. Full media, installer and dataset payloads are not downloaded. HTTP failures are published honestly beside the affected item. Source-published checksums are shown where available, with algorithm and filename; no claim is made that the payload itself was verified.
+**Browser tool · Check and publish** runs daily at **10:17 UTC** and on manual dispatch. A bounded GET parses each small torrent (maximum 4 MB). A research-file check sends `Range: bytes=0-0`, reads at most one byte and closes the response even if the server ignores Range. Canadian table checks read at most 64 bytes, reject HTML and check ZIP prefixes. File sizes come from full response lengths or the totals in range headers. Unknown sizes sort last and are omitted when a size cap applies. Full media, installer and dataset payloads are not downloaded. HTTP failures are shown beside the affected item. A publisher can refuse an automated request even when the file works in a browser. Source-published checksums are shown where available, with algorithm and filename; no claim is made that the payload itself was verified.
 
 All requests are HTTPS to explicit source-domain families. Redirects are checked against the same allowlist. A source metadata failure preserves the prior complete catalogue and fails the refresh; it cannot publish an empty successful edition. Successful source collection can report unavailable individual downloads. `web/data/catalogue.json` contains `checked_at`, individual check dates, source counts and availability states. Source data is committed only after unit, build and browser checks succeed, before Pages deployment. Publication workflows are serialized and scheduled/manual runs check out current `main`.
 
@@ -24,11 +25,13 @@ The independent watchdog should probe `/openseed/data/catalogue.json`, field **`
 
 ## Expand or customize
 
-Edit `config/sources.json`:
+Edit `config/sources.json`.
+
+- Add Canadian files under `canada` with a unique ID, publisher, download and terms URLs, a short description and a related CoolCode view. Verify that the view uses the table. Allowlist any new download host in `scripts/refresh.py`.
 
 - Add official distribution index entries using the existing listing adapter. Include a documented licence/redistribution link and checksum filename. Add a separate adapter for a substantially different publisher format; do not silently scrape arbitrary hosts.
 - Add another Internet Archive identifier under `archive.ids`. It appears only if its metadata contains an allowlisted open licence and an actual torrent file.
-- Change `zenodo.queries`, its search row count and the allowed licence IDs. Dataset filters still apply. `max_items_per_source` bounds collection size, not browser search; accepted range is 1–50.
+- Change `zenodo.queries`, its search row count and the allowed licence IDs. Dataset filters still apply. `max_items_per_source` limits each Linux listing and the combined Zenodo selection to 1–50 entries. Explicit archive and Canadian lists are separate.
 
 Run `python3 scripts/refresh.py`, review `web/data/catalogue.json`, run the checks, and push to `main`; alternatively push configuration and manually dispatch **Browser tool · Check and publish**. Adding sources must also update the explicit HTTPS host allowlist where needed, tests and this source note. Ordinary code pushes build offline from the saved catalogue and do not imply a fresh download check.
 
@@ -39,6 +42,8 @@ python3 scripts/build.py
 ```
 
 CI tests the real saved catalogue, combined filters, safe text rendering, project subpaths and mobile layout with Chromium. `dist/` is generated and not committed. The homepage catalogue and watchdog are maintained centrally in `jsdyer/jsdyer.github.io`.
+
+The offline builder writes four searchable collection guides and a project sitemap. Record links use public IDs and an optional speed preset in URL fragments. A removed release displays a missing-record message. The main list adds twelve cards at a time and CSV covers every match. Ideal transfer time divides eight times the listed byte count by decimal bits per second. Dial-up is included for the curious.
 
 ## Privacy
 

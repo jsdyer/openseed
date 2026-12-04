@@ -1,1 +1,116 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{{DESCRIPTION}}"><title>Official Linux torrents and open data downloads · CoolCode</title><link rel="stylesheet" href="./style.css">{{VISIT_COUNTER}}</head><body data-tool-id="{{TOOL_ID}}"><header><a href="https://coolcode.ca/">CoolCode</a><span>Useful things worth sharing</span><a href="{{SOURCE_URL}}">Source code</a></header><main><section class="hero"><div><p class="eyebrow">PUBLIC SOURCES · CLEAR PROVENANCE</p><h1>{{TITLE}}</h1><p class="lead">Who published this download?</p><p>Search for a title such as Debian, then open its record to check the publisher, licence and date of the last link check.</p></div><div class="hero-art" aria-hidden="true"><span>LINUX</span><span>ARCHIVE</span><span>RESEARCH</span><p>Discover · Verify · Share</p></div></section><div id="status" class="status" role="status">Loading the last verified catalogue…</div><section class="filters" aria-label="Catalogue filters"><div><label for="query">Search titles and descriptions</label><input type="search" id="query" placeholder="Try Debian, space, ocean…"></div><div><label for="kind">Collection</label><select id="kind"><option value="">All collections</option></select></div><div><label for="provider">Publisher or repository</label><select id="provider"><option value="">All sources</option></select></div><div><label for="max-size">Maximum download size (GB)</label><input id="max-size" type="number" min="0" step="any" placeholder="Any size"></div><label class="checkbox"><input type="checkbox" id="available">Last check available only</label><button type="button" id="reset">Reset filters</button></section><div class="results-heading"><p id="count" role="status"></p><button type="button" id="export">Export results CSV</button></div><section id="results" class="results" aria-label="Downloads"></section><section class="notes"><h2>What “available” means</h2><p>A scheduled check fetched and parsed the small torrent file, or requested the first byte of the listed research file. It did <strong>not</strong> download the full payload, verify every file’s contents or measure swarm seeders. A link that responded then may fail now. Failed checks remain visible.</p><p>Linux installers contain packages under individual licences. Archive licences are supplied by the uploader; verify rights for your intended use. Only explicitly allowlisted open licences enter the archive and research collections. Checksums are source-published metadata, not a completed verification of a file on your computer.</p><p>For Zenodo records with several files, the card links to the smallest listed file and shows the record’s total separately. Open the source record to choose other files.</p></section><section class="more"><h2>Keep exploring</h2><p>This is a curated, expandable catalogue, not a complete torrent index. Search more at the original repositories:</p><div id="external-search"><a id="archive-search" href="https://archive.org/advancedsearch.php">Internet Archive search</a><a id="zenodo-search" href="https://zenodo.org/">Zenodo search</a><a href="https://www.debian.org/CD/torrent-cd/">Debian official torrents</a><a href="https://ubuntu.com/download/alternative-downloads">Ubuntu official torrents</a><a href="https://coolcode.ca/torrentlens/">Inspect a torrent locally</a></div><p>Your catalogue filters stay in this tab. Opening an external search sends the search words to that provider; opening a download contacts its host. No torrent client is embedded here and no downloading or seeding starts automatically.</p></section></main><footer><a href="https://coolcode.ca/">More CoolCode tools</a>{{ISSUE_LINK}}<a href="./data/catalogue.json">Download catalogue JSON</a></footer><script type="module" src="./app.mjs"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}">
+<title>Canadian datasets, Linux torrents and archive films · CoolCode</title>
+<link rel="stylesheet" href="./style.css">{{VISIT_COUNTER}}</head>
+<body data-tool-id="{{TOOL_ID}}">
+<header>
+<a href="https://coolcode.ca/">CoolCode</a>
+<span>Useful things worth sharing</span>
+<a href="{{SOURCE_URL}}">Source code</a>
+</header>
+<main>
+<section class="hero">
+<div>
+<p class="eyebrow">OPEN DOWNLOADS</p>
+<h1>{{TITLE}}</h1>
+<p class="lead">Get the files behind the charts.</p>
+<p>Explore Canadian data in CoolCode or take home the original files. You can also find Linux installers, archive films and research datasets. <a href="#item=ia%3AElephantsDream&amp;speed=0.056">How long would a film take on dial-up?</a></p>
+</div>
+<div class="hero-art" aria-hidden="true">
+<span>CANADA</span>
+<span>LINUX</span>
+<span>ARCHIVE</span>
+<span>RESEARCH</span>
+<p>Discover · Verify · Share</p>
+</div>
+</section>
+<div id="status" class="status" role="status">Loading the latest catalogue…</div>
+<div class="shortcuts" id="shortcuts" aria-label="Try a collection">
+</div>
+<section class="filters" aria-label="Catalogue filters">
+<div>
+<label for="query">Search files, topics or tools</label>
+<input type="search" id="query" placeholder="Try Price Atlas, Debian, ocean…">
+</div>
+<div>
+<label for="kind">Collection</label>
+<select id="kind">
+<option value="">All collections</option>
+</select>
+</div>
+<div>
+<label for="provider">Publisher or repository</label>
+<select id="provider">
+<option value="">All sources</option>
+</select>
+</div>
+<div>
+<label for="max-size">Maximum download size (GB)</label>
+<input id="max-size" type="number" min="0" step="any" placeholder="Any size">
+</div>
+<div>
+<label for="order">Order</label>
+<select id="order">
+<option value="">By collection</option>
+<option value="small">Smallest first</option>
+<option value="large">Largest first</option>
+</select>
+</div>
+<div>
+<label for="speed">Estimate download time</label>
+<select id="speed">
+<option value="">Choose a speed</option>
+<option value="0.056">56 kbps dial-up</option>
+<option value="5">5 Mbps</option>
+<option value="25">25 Mbps</option>
+<option value="100">100 Mbps</option>
+<option value="1000">1 Gbps</option>
+</select>
+</div>
+<label class="checkbox">
+<input type="checkbox" id="available">Last check available only</label>
+<button type="button" id="reset">Reset filters</button>
+</section>
+<p id="timing" hidden>Times assume the full selected speed throughout. Real transfers can take longer. Torrent times use the full payload. Zenodo times cover the selected file.</p>
+<div class="results-heading">
+<p id="count" role="status">
+</p>
+<button type="button" id="export">Export results CSV</button>
+</div>
+<section id="results" class="results" aria-label="Downloads">
+</section>
+<button id="more" hidden>Show more</button>
+<section class="notes">
+<h2>Browse the collection guides</h2>
+<p>
+<!-- guides -->
+</p>
+<h2>What “available” means</h2>
+<p>A scheduled check fetched and parsed the small torrent file, or read a small sample of the listed data file. It did <strong>not</strong> download the full payload, verify every file’s contents or measure swarm seeders. A link that responded then may fail now. Failed checks remain visible.</p>
+<p>Linux installers contain packages under individual licences. Archive licences are supplied by the uploader; verify rights for your intended use. Archive films and research records must carry a listed open licence. Municipal data terms cover the inventory. Artworks may have separate rights. A linked CoolCode tool can use an earlier edition or a selection from a larger table. Checksums are source-published metadata, not a completed verification of a file on your computer.</p>
+<p>For Zenodo records with several files, the card links to the smallest listed file and shows the record’s total separately. Open the source record to choose other files.</p>
+</section>
+<section class="more">
+<h2>Keep exploring</h2>
+<p>This is a curated, expandable catalogue, not a complete torrent index. Search more at the original repositories.</p>
+<div id="external-search">
+<a id="archive-search" href="https://archive.org/advancedsearch.php">Internet Archive search</a>
+<a id="zenodo-search" href="https://zenodo.org/">Zenodo search</a>
+<a href="https://www.debian.org/CD/torrent-cd/">Debian official torrents</a>
+<a href="https://ubuntu.com/download/alternative-downloads">Ubuntu official torrents</a>
+<a href="https://coolcode.ca/torrentlens/">Inspect a torrent locally</a>
+</div>
+<p>Your filters stay in this tab. A record link includes the public catalogue ID and any selected speed preset. Opening an external search sends the search words to that provider; opening a download contacts its host. No torrent client is embedded here and no downloading or seeding starts automatically.</p>
+</section>
+</main>
+<footer>
+<a href="https://coolcode.ca/">More CoolCode tools</a>{{ISSUE_LINK}}<a href="./data/catalogue.json">Download catalogue JSON</a>
+</footer>
+<script type="module" src="./app.mjs">
+</script>
+</body>
+</html>

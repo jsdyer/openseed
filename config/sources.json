@@ -1,11 +1,256 @@
 {
-  "max_items_per_source": 12,
+  "max_items_per_source": 30,
   "linux": [
-    {"id":"ubuntu-lts","name":"Ubuntu LTS","index":"https://releases.ubuntu.com/26.04/","source_url":"https://ubuntu.com/download/alternative-downloads","checksums":"SHA256SUMS","license_url":"https://ubuntu.com/legal/intellectual-property-policy","license_label":"Distribution packages have individual licences; official redistribution terms"},
-    {"id":"debian-amd64","name":"Debian amd64","index":"https://cdimage.debian.org/debian-cd/current/amd64/bt-cd/","source_url":"https://www.debian.org/CD/torrent-cd/","checksums":"SHA256SUMS","license_url":"https://www.debian.org/legal/licenses/","license_label":"Individual package licences; installer may include non-free firmware"},
-    {"id":"debian-arm64","name":"Debian arm64","index":"https://cdimage.debian.org/debian-cd/current/arm64/bt-cd/","source_url":"https://www.debian.org/CD/torrent-cd/","checksums":"SHA256SUMS","license_url":"https://www.debian.org/legal/licenses/","license_label":"Individual package licences; installer may include non-free firmware"},
-    {"id":"arch","name":"Arch Linux","index":"https://archlinux.org/download/","source_url":"https://archlinux.org/download/","license_url":"https://wiki.archlinux.org/title/Arch_Linux","license_label":"Distribution packages have individual licences; official installer","adapter":"arch"}
+    {
+      "id": "ubuntu-lts",
+      "name": "Ubuntu LTS",
+      "index": "https://releases.ubuntu.com/26.04/",
+      "source_url": "https://ubuntu.com/download/alternative-downloads",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "license_label": "Distribution packages have individual licences; official redistribution terms"
+    },
+    {
+      "id": "debian-amd64",
+      "name": "Debian amd64",
+      "index": "https://cdimage.debian.org/debian-cd/current/amd64/bt-cd/",
+      "source_url": "https://www.debian.org/CD/torrent-cd/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "license_label": "Individual package licences; installer may include non-free firmware"
+    },
+    {
+      "id": "debian-arm64",
+      "name": "Debian arm64",
+      "index": "https://cdimage.debian.org/debian-cd/current/arm64/bt-cd/",
+      "source_url": "https://www.debian.org/CD/torrent-cd/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "license_label": "Individual package licences; installer may include non-free firmware"
+    },
+    {
+      "id": "arch",
+      "name": "Arch Linux",
+      "index": "https://archlinux.org/download/",
+      "source_url": "https://archlinux.org/download/",
+      "license_url": "https://wiki.archlinux.org/title/Arch_Linux",
+      "license_label": "Distribution packages have individual licences; official installer",
+      "adapter": "arch"
+    },
+    {
+      "id": "kubuntu",
+      "name": "Kubuntu",
+      "index": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/",
+      "source_url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "license_label": "Distribution packages have individual licences; official redistribution terms"
+    },
+    {
+      "id": "xubuntu",
+      "name": "Xubuntu",
+      "index": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/",
+      "source_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "license_label": "Distribution packages have individual licences; official redistribution terms"
+    },
+    {
+      "id": "lubuntu",
+      "name": "Lubuntu",
+      "index": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/",
+      "source_url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "license_label": "Distribution packages have individual licences; official redistribution terms"
+    },
+    {
+      "id": "ubuntustudio",
+      "name": "Ubuntu Studio",
+      "index": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/",
+      "source_url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "license_label": "Distribution packages have individual licences; official redistribution terms"
+    },
+    {
+      "id": "ubuntu-budgie",
+      "name": "Ubuntu Budgie",
+      "index": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/",
+      "source_url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "license_label": "Distribution packages have individual licences; official redistribution terms"
+    },
+    {
+      "id": "debian-live",
+      "name": "Debian live desktops",
+      "index": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "license_label": "Individual package licences; installer may include non-free firmware"
+    },
+    {
+      "id": "debian-dvd",
+      "name": "Debian DVD",
+      "index": "https://cdimage.debian.org/debian-cd/current/amd64/bt-dvd/",
+      "source_url": "https://cdimage.debian.org/debian-cd/current/amd64/bt-dvd/",
+      "checksums": "SHA256SUMS",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "license_label": "Individual package licences; installer may include non-free firmware"
+    }
   ],
-  "archive": {"ids":["DuckandC1951","BigBuckBunny_328","Sintel","ElephantsDream","AIsforAtom1953","Designfo1956"],"open_license_prefixes":["https://creativecommons.org/licenses/by/","https://creativecommons.org/licenses/by-sa/","https://creativecommons.org/publicdomain/","https://creativecommons.org/licenses/publicdomain/"]},
-  "zenodo": {"queries":["Canada","astronomy","ocean"],"rows":12,"open_license_ids":["cc-by-4.0","cc-by-3.0","cc-by-sa-4.0","cc0-1.0","odc-by-1.0","odc-odbl-1.0","pddl-1.0"]}
+  "archive": {
+    "ids": [
+      "DuckandC1951",
+      "BigBuckBunny_328",
+      "Sintel",
+      "ElephantsDream",
+      "AIsforAtom1953",
+      "Designfo1956",
+      "TheGeneral",
+      "TripDown1905",
+      "HisGirlFriday",
+      "ShyGuy1947",
+      "DatingDo1949",
+      "SanFranc1906"
+    ],
+    "open_license_prefixes": [
+      "https://creativecommons.org/licenses/by/",
+      "https://creativecommons.org/licenses/by-sa/",
+      "https://creativecommons.org/publicdomain/",
+      "https://creativecommons.org/licenses/publicdomain/"
+    ]
+  },
+  "zenodo": {
+    "queries": [
+      "Canada",
+      "astronomy",
+      "ocean",
+      "glaciers",
+      "bird migration",
+      "wildfire"
+    ],
+    "rows": 12,
+    "open_license_ids": [
+      "cc-by-4.0",
+      "cc-by-3.0",
+      "cc-by-sa-4.0",
+      "cc0-1.0",
+      "odc-by-1.0",
+      "odc-odbl-1.0",
+      "pddl-1.0"
+    ]
+  },
+  "canada": [
+    {
+      "id": "17100147",
+      "title": "Baby names across Canada",
+      "description": "Look up a first name in the national series, then compare it with the published provincial lists.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100147-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/namewaves/",
+      "related_label": "Make a name print · Name Waves"
+    },
+    {
+      "id": "17100148",
+      "title": "Population by age in Canadian cities",
+      "description": "Compare the age mix of census metropolitan areas using annual estimates.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100148-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/census-lens/ages/",
+      "related_label": "Compare community profiles · Census Lens"
+    },
+    {
+      "id": "18100245",
+      "title": "Monthly grocery and retail prices",
+      "description": "Follow the price of ground beef, milk and other products by package size and province.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100245-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/priceatlas/",
+      "related_label": "Compare grocery prices · Price Atlas"
+    },
+    {
+      "id": "37100003",
+      "title": "University tuition by field of study",
+      "description": "Compare published average fees across fields and provinces. Individual universities set their own fees.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710000301",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100003-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/tuitiontrail/",
+      "related_label": "Compare tuition · Tuition Trail"
+    },
+    {
+      "id": "37100287",
+      "title": "Employment income after graduation",
+      "description": "Explore median earnings at different intervals after graduation alongside tuition data.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710028701",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100287-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/tuitiontrail/",
+      "related_label": "Explore graduate income · Tuition Trail"
+    },
+    {
+      "id": "36100222",
+      "title": "Provincial economic accounts",
+      "description": "Find exports to other provinces in the expenditure accounts. Separate current dollars from inflation-adjusted figures.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022201",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100222-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/exportneighbours/interprovincial/",
+      "related_label": "Compare provincial exports · Export Neighbours"
+    },
+    {
+      "id": "12100088",
+      "title": "Trade between provinces by product",
+      "description": "Follow goods and services from one province to another in the detailed trade tables.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210008801",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/12100088-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/exportneighbours/interprovincial/",
+      "related_label": "Explore trade routes · Export Neighbours"
+    },
+    {
+      "id": "calgary",
+      "title": "Calgary public art locations",
+      "description": "Download the city inventory as a spreadsheet or explore the locations on a map. Artwork rights are separate.",
+      "provider": "City of Calgary",
+      "source_url": "https://data.calgary.ca/d/2kp2-hsy7",
+      "download_url": "https://data.calgary.ca/api/views/2kp2-hsy7/rows.csv?accessType=DOWNLOAD",
+      "license_url": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa",
+      "license_label": "City of Calgary open data terms",
+      "related_url": "https://coolcode.ca/publicartatlas/?area=Calgary",
+      "related_label": "Map art in Calgary · Public Art Atlas"
+    },
+    {
+      "id": "edmonton",
+      "title": "Edmonton public art locations",
+      "description": "Download the city inventory as a spreadsheet or explore the locations on a map. Artwork rights are separate.",
+      "provider": "City of Edmonton",
+      "source_url": "https://data.edmonton.ca/d/3j8x-xkfh",
+      "download_url": "https://data.edmonton.ca/api/views/3j8x-xkfh/rows.csv?accessType=DOWNLOAD",
+      "license_url": "https://data.edmonton.ca/d/3j8x-xkfh",
+      "license_label": "City of Edmonton open data terms",
+      "related_url": "https://coolcode.ca/publicartatlas/?area=Edmonton",
+      "related_label": "Map art in Edmonton · Public Art Atlas"
+    }
+  ]
 }

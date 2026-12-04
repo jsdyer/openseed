@@ -2,6 +2,7 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import os
 import shutil
 import tempfile
 import threading
@@ -24,7 +25,7 @@ def main():
         threading.Thread(target=server.serve_forever, daemon=True).start()
         try:
             with sync_playwright() as p:
-                browser = p.chromium.launch()
+                browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH"))
                 page = browser.new_page(viewport={"width": 1280, "height": 1000})
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
@@ -33,7 +34,7 @@ def main():
                 initial = page.locator(".card").count()
                 assert initial > 5
                 page.locator("#kind").select_option("Linux")
-                assert page.locator(".card").count() < initial
+                assert page.locator(".card").count() > 0
                 page.locator("#query").fill("Debian amd64")
                 assert page.locator(".card").count() > 0
                 assert "amd64" in page.locator(".card").first.inner_text()
@@ -49,6 +50,25 @@ def main():
                 page.set_viewport_size({"width": 390, "height": 844})
                 assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
                 page.screenshot(path=str(screenshots / "mobile.png"), full_page=True)
+                page.set_viewport_size({"width":320,"height":800})
+                page.locator("#more").click()
+                assert page.locator(".card").count()>initial
+                page.locator('[data-kind="Canadian data"]').click()
+                assert page.locator('a[href*="priceatlas"]').count()==1
+                page.locator('#speed').select_option('0.056')
+                page.locator('#order').select_option('small')
+                assert page.locator('.duration').count()>0
+                assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+                page.get_by_text("How long would a film take on dial-up?").click()
+                page.locator(".card h2",has_text="Elephants Dream").wait_for()
+                assert page.locator("#speed").input_value()=="0.056"
+                assert page.locator(".card").count()==1
+                page.locator('a[href="./canadian-data/"]').click()
+                page.locator('a[href*="ca%3A18100245"]').click()
+                page.locator('a[href*="priceatlas"]').wait_for()
+                assert page.locator('.card').count()==1
+                page.locator('#reset').click()
+                assert page.locator('.card').count()==initial
                 assert not errors, errors
                 browser.close()
             print("Browser checks passed: real catalogue, combined filters, safe text, reset and mobile layout")

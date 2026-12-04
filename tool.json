@@ -1,14 +1,21 @@
 {
   "id": "openseed",
   "title": "Open Seed",
-  "description": "Find official Linux torrents, openly licensed archive media and research datasets with dated download checks.",
+  "description": "Download Canadian tables behind CoolCode charts, official Linux torrents, archive films and open research files. Check sizes, licences and estimated transfer times.",
   "category": "projects",
   "tags": [
     "Linux",
     "torrent",
     "open data",
     "archive",
-    "downloads"
+    "downloads",
+    "Statistics Canada",
+    "public art",
+    "Debian",
+    "Ubuntu",
+    "Zenodo",
+    "Internet Archive",
+    "dial-up"
   ],
   "icon": "package-open",
   "url": "/openseed/",
@@ -17,7 +24,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Official Ubuntu, Debian and Arch torrents, openly licensed Internet Archive media and Zenodo datasets with bounded download checks.",
+    "detail": "Publisher files from Statistics Canada and municipal art inventories, Linux release pages, Internet Archive films and Zenodo datasets. Dated checks sample files or parse torrent metadata.",
     "cadence": "Daily"
   }
 }

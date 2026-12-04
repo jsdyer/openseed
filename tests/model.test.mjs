@@ -7,3 +7,14 @@ test('expand beyond starter catalogue',()=>{const row={...data.items[0],id:'futu
 test('reject duplicate IDs and unsafe links',()=>{assert.throws(()=>validateCatalogue({...data,items:[data.items[0],data.items[0]]}));assert.equal(safeLink('javascript:alert(1)'),null);assert.equal(safeLink('https://name:pass@example.org/'),null);});
 test('availability errors remain discoverable',()=>{const row={...data.items[0],availability:'unavailable',http_status:404};assert.equal(filterItems([row],{}).length,1);assert.equal(filterItems([row],{availableOnly:true}).length,0);});
 test('sizes and CSV correctly escaped',()=>{assert.equal(formatBytes(1000000000),'1 GB');assert.equal(formatBytes(null),'Size not published');assert.match(csv([{...data.items[0],title:'=1+1'}]),/"'=1\+1"/);assert.match(csv([{...data.items[0],title:'A "quoted" title'}]),/A ""quoted"" title/);});
+import {transferTime,orderItems} from '../web/model.mjs';
+test('ideal time uses decimal bits and omits unknown sizes',()=>{
+ assert.equal(transferTime(7000,0.056),'1 second');
+ assert.equal(transferTime(750000000,100),'1 minute');
+ assert.equal(transferTime(null,100),'');
+});
+test('unknown sizes sort last in either direction',()=>{
+ const rows=[{size_bytes:null},{size_bytes:0},{size_bytes:2}];
+ assert.deepEqual(orderItems(rows,'small').map(r=>r.size_bytes),[0,2,null]);
+ assert.deepEqual(orderItems(rows,'large').map(r=>r.size_bytes),[2,0,null]);
+});

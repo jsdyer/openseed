@@ -1,45 +1,142 @@
 {
   "schema": "openseed.v1",
-  "checked_at": "2026-12-04T12:22:25.642653Z",
+  "checked_at": "2026-12-04T18:38:35.119413Z",
   "sources": [
     {
       "id": "arch",
       "state": "ok",
       "items": 1,
-      "checked_at": "2026-12-04T12:22:25.642653Z"
+      "checked_at": "2026-12-04T18:38:35.119413Z"
     },
     {
       "id": "archive",
       "state": "ok",
-      "items": 5,
-      "checked_at": "2026-12-04T12:22:25.642653Z"
+      "items": 11,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "canada",
+      "state": "ok",
+      "items": 9,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
     },
     {
       "id": "debian-amd64",
       "state": "ok",
       "items": 3,
-      "checked_at": "2026-12-04T12:22:25.642653Z"
+      "checked_at": "2026-12-04T18:38:35.119413Z"
     },
     {
       "id": "debian-arm64",
       "state": "ok",
       "items": 1,
-      "checked_at": "2026-12-04T12:22:25.642653Z"
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "debian-dvd",
+      "state": "ok",
+      "items": 1,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "debian-live",
+      "state": "ok",
+      "items": 9,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "kubuntu",
+      "state": "ok",
+      "items": 2,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "lubuntu",
+      "state": "ok",
+      "items": 2,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "ubuntu-budgie",
+      "state": "ok",
+      "items": 2,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
     },
     {
       "id": "ubuntu-lts",
       "state": "ok",
       "items": 4,
-      "checked_at": "2026-12-04T12:22:25.642653Z"
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "ubuntustudio",
+      "state": "ok",
+      "items": 2,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
+    },
+    {
+      "id": "xubuntu",
+      "state": "ok",
+      "items": 5,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
     },
     {
       "id": "zenodo",
       "state": "ok",
-      "items": 12,
-      "checked_at": "2026-12-04T12:22:25.642653Z"
+      "items": 30,
+      "checked_at": "2026-12-04T18:38:35.119413Z"
     }
   ],
   "items": [
+    {
+      "id": "ia:TripDown1905",
+      "title": "[Trip Down Market Street Before the Fire, A]",
+      "kind": "Archive media",
+      "provider": "Internet Archive",
+      "source_id": "archive",
+      "source_url": "https://archive.org/details/TripDown1905",
+      "description": "PLEASE NOTE: A much higher-quality DV version (2.3 GB) now available at http://www.archive.org/details/TripDownMarketStreetrBeforeTheFire Pictures San Francisco's main thoroughfare as seen from the front window of a moving Market Street cable car, before the downtown area was destroyed in the 1906 earthquake and fire. This unusual record has been called the first \"structural film\" because it follo",
+      "download_url": "https://archive.org/download/TripDown1905/TripDown1905_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 750155030,
+      "license_label": "licenses/publicdomain",
+      "license_url": "https://creativecommons.org/licenses/publicdomain/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "TripDown1905.asr.js",
+          "value": "0154d30403f2dceace50448b233fbdde3fa37210"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "TripDown1905.asr.srt",
+          "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "TripDown1905.mpeg",
+          "value": "8d77cd8dae63f188355200e34600fff2cf723327"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "TripDown1905.storj-store.trigger",
+          "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "TripDown1905_256kb.rm",
+          "value": "8bf95bcf0585394d29a7ff89083a2b1e8feb4545"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/TripDown1905",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "a2093ff6300d9cfc8e42512c535dd16012304a74",
+      "file_count": 17,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
     {
       "id": "ia:BigBuckBunny_328",
       "title": "Big Buck Bunny",
@@ -71,10 +168,59 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/BigBuckBunny_328",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "68ab7e0045144c33878900df2c5cac0a2ec2dc5b",
       "file_count": 6,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:DatingDo1949",
+      "title": "Dating: Do's and Don'ts",
+      "kind": "Archive media",
+      "provider": "Internet Archive",
+      "source_id": "archive",
+      "source_url": "https://archive.org/details/DatingDo1949",
+      "description": "Classic instructional film for teen daters, presented here in the rare (but incomplete) Kodachrome version.",
+      "download_url": "https://archive.org/download/DatingDo1949/DatingDo1949_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 900332845,
+      "license_label": "licenses/publicdomain",
+      "license_url": "https://creativecommons.org/licenses/publicdomain/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "DatingDo1949.asr.js",
+          "value": "b1363ac93f4195a18d44319eebc94c452394ef91"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "DatingDo1949.asr.srt",
+          "value": "8771a124d46a3a33229e11307dc95e44858a57f4"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "DatingDo1949.avi",
+          "value": "6d5dce0f82256b236ad038104f00e33f6be6f156"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "DatingDo1949.mpeg",
+          "value": "208d84b68e6530fb7cf89cacdab3572993d03709"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "DatingDo1949.pack-car.trigger",
+          "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/DatingDo1949",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "5e72092448135eb5caed80ed005a8894ef1faa18",
+      "file_count": 23,
       "availability": "available",
       "http_status": 200,
       "error": null
@@ -120,8 +266,8 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/Designfo1956",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "2945470224d479efe92fe4aceb663d88b9141250",
       "file_count": 17,
       "availability": "available",
@@ -169,8 +315,8 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/DuckandC1951",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "14680b9d2dc2332852c45d4cbc5ea34c2f1c8797",
       "file_count": 23,
       "availability": "available",
@@ -218,10 +364,142 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/ElephantsDream",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "acb47ba3958759fdf09f36eeb80fe51c45c1abc9",
       "file_count": 134,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:HisGirlFriday",
+      "title": "His Girl Friday",
+      "kind": "Archive media",
+      "provider": "Internet Archive",
+      "source_id": "archive",
+      "source_url": "https://archive.org/details/HisGirlFriday",
+      "description": "A newspaper editor uses every trick in the book to keep his ace reporter ex-wife from remarrying. - IMDB Description",
+      "download_url": "https://archive.org/download/HisGirlFriday/HisGirlFriday_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 2099749244,
+      "license_label": "licenses/publicdomain",
+      "license_url": "https://creativecommons.org/licenses/publicdomain/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "MoviePowderPresentsHisGirlFriday.avi",
+          "value": "91d66c18795824390f03949532e67bcd94e83602"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "__ia_thumb.jpg",
+          "value": "acfaa32533ae55ed4ff946fca0204be96b68b73f"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/HisGirlFriday",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "0fbeea49965c7511ea7b69b0aec22f7bcab4cb6e",
+      "file_count": 7,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:SanFranc1906",
+      "title": "San Francisco Earthquake Aftermath, Part 1",
+      "kind": "Archive media",
+      "provider": "Internet Archive",
+      "source_id": "archive",
+      "source_url": "https://archive.org/details/SanFranc1906",
+      "description": "Scenes of displaced people and damaged buildings in San Francisco after the 1906 earthquake and fire. Original film is in need of repair, jumps and rolls out of frame.",
+      "download_url": "https://archive.org/download/SanFranc1906/SanFranc1906_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 1782433231,
+      "license_label": "licenses/publicdomain",
+      "license_url": "https://creativecommons.org/licenses/publicdomain/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "SanFranc1906.asr.js",
+          "value": "1bc826a5caeda72861c07747d0a997d1d3992fad"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "SanFranc1906.asr.srt",
+          "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "SanFranc1906.mpeg",
+          "value": "404ecb0d20e5ad27ac3eb8a62181d25afdd17fae"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "SanFranc1906.pack-car.trigger",
+          "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "SanFranc1906.transmit-car-offline.log",
+          "value": "6dc0e68fd196c29d71adfd628660d1e8d593e1c5"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/SanFranc1906",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "be8a861454d53b5021f4065e5ed8e72232cb4132",
+      "file_count": 18,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:ShyGuy1947",
+      "title": "Shy Guy",
+      "kind": "Archive media",
+      "provider": "Internet Archive",
+      "source_id": "archive",
+      "source_url": "https://archive.org/details/ShyGuy1947",
+      "description": "Phil (Dick York), new in his high school, follows his father's suggestion and observes the most popular students to determine what makes them popular. By offering to help others he becomes popular himself and sheds his shyness.",
+      "download_url": "https://archive.org/download/ShyGuy1947/ShyGuy1947_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 1018302583,
+      "license_label": "licenses/publicdomain",
+      "license_url": "https://creativecommons.org/licenses/publicdomain/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "ShyGuy1947.asr.js",
+          "value": "3a3a1bfc45e00b15e12591f1266a14add7215192"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "ShyGuy1947.asr.srt",
+          "value": "f8f5916f75e13f3c41d452594fe07d8ccbcb7882"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "ShyGuy1947.avi",
+          "value": "e4e684ed40ab6925b97a2adfab8895ddc5eebedc"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "ShyGuy1947.mpeg",
+          "value": "24f637e0a31b8704e85c2d50642dc30ecde1797a"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "ShyGuy1947.pack-car.trigger",
+          "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/ShyGuy1947",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "722674ba6776e6e2ac319f0870f5219af8ebc7d1",
+      "file_count": 23,
       "availability": "available",
       "http_status": 200,
       "error": null
@@ -262,12 +540,253 @@
         }
       ],
       "checksum_url": "https://archive.org/metadata/Sintel",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "5301d943b64fa79bc6e1ab36fae18dec67995bfb",
       "file_count": 12,
       "availability": "available",
       "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:TheGeneral",
+      "title": "The General",
+      "kind": "Archive media",
+      "provider": "Internet Archive",
+      "source_id": "archive",
+      "source_url": "https://archive.org/details/TheGeneral",
+      "description": "Union solders have stolen The General, a Confederate train manned by Johnnie Gray, who was unable to enlist in the Confederate army because he is needed as an engineer. The Union plans to use the train to supply its soldiers in a sneak attack against the Confederates. But now it's up to Gray and his love, Annabelle Lee, to reclaim The General, recross enemy lines, and warn the Confederates. The Ge",
+      "download_url": "https://archive.org/download/TheGeneral/TheGeneral_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 1305342999,
+      "license_label": "licenses/publicdomain",
+      "license_url": "https://creativecommons.org/licenses/publicdomain/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "The_General.mpeg",
+          "value": "855b5dd33ebec2eb672424e4a931225a5cf6a228"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "__ia_thumb.jpg",
+          "value": "2997edd73d1fcaf14e742301ef56d77e0217d5ce"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/TheGeneral",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "192cc0a651de95857902131fde0b58a6f007c5bb",
+      "file_count": 6,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ca:17100147",
+      "title": "Baby names across Canada",
+      "description": "Look up a first name in the national series, then compare it with the published provincial lists.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100147-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/namewaves/",
+      "related_label": "Make a name print · Name Waves",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "17100147-eng.zip",
+      "size_bytes": 41740086,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "ca:calgary",
+      "title": "Calgary public art locations",
+      "description": "Download the city inventory as a spreadsheet or explore the locations on a map. Artwork rights are separate.",
+      "provider": "City of Calgary",
+      "source_url": "https://data.calgary.ca/d/2kp2-hsy7",
+      "download_url": "https://data.calgary.ca/api/views/2kp2-hsy7/rows.csv?accessType=DOWNLOAD",
+      "license_url": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa",
+      "license_label": "City of Calgary open data terms",
+      "related_url": "https://coolcode.ca/publicartatlas/?area=Calgary",
+      "related_label": "Map art in Calgary · Public Art Atlas",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "rows.csv",
+      "size_bytes": null,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ca:edmonton",
+      "title": "Edmonton public art locations",
+      "description": "Download the city inventory as a spreadsheet or explore the locations on a map. Artwork rights are separate.",
+      "provider": "City of Edmonton",
+      "source_url": "https://data.edmonton.ca/d/3j8x-xkfh",
+      "download_url": "https://data.edmonton.ca/api/views/3j8x-xkfh/rows.csv?accessType=DOWNLOAD",
+      "license_url": "https://data.edmonton.ca/d/3j8x-xkfh",
+      "license_label": "City of Edmonton open data terms",
+      "related_url": "https://coolcode.ca/publicartatlas/?area=Edmonton",
+      "related_label": "Map art in Edmonton · Public Art Atlas",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "rows.csv",
+      "size_bytes": null,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ca:37100287",
+      "title": "Employment income after graduation",
+      "description": "Explore median earnings at different intervals after graduation alongside tuition data.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710028701",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100287-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/tuitiontrail/",
+      "related_label": "Explore graduate income · Tuition Trail",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "37100287-eng.zip",
+      "size_bytes": 33539478,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "ca:18100245",
+      "title": "Monthly grocery and retail prices",
+      "description": "Follow the price of ground beef, milk and other products by package size and province.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100245-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/priceatlas/",
+      "related_label": "Compare grocery prices · Price Atlas",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "18100245-eng.zip",
+      "size_bytes": 1710337,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "ca:17100148",
+      "title": "Population by age in Canadian cities",
+      "description": "Compare the age mix of census metropolitan areas using annual estimates.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100148-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/census-lens/ages/",
+      "related_label": "Compare community profiles · Census Lens",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "17100148-eng.zip",
+      "size_bytes": 22688780,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "ca:36100222",
+      "title": "Provincial economic accounts",
+      "description": "Find exports to other provinces in the expenditure accounts. Separate current dollars from inflation-adjusted figures.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022201",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100222-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/exportneighbours/interprovincial/",
+      "related_label": "Compare provincial exports · Export Neighbours",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "36100222-eng.zip",
+      "size_bytes": 2397522,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "ca:12100088",
+      "title": "Trade between provinces by product",
+      "description": "Follow goods and services from one province to another in the detailed trade tables.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210008801",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/12100088-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/exportneighbours/interprovincial/",
+      "related_label": "Explore trade routes · Export Neighbours",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "12100088-eng.zip",
+      "size_bytes": 2798760,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "ca:37100003",
+      "title": "University tuition by field of study",
+      "description": "Compare published average fees across fields and provinces. Individual universities set their own fees.",
+      "provider": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710000301",
+      "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100003-eng.zip",
+      "license_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "license_label": "Statistics Canada Open Licence",
+      "related_url": "https://coolcode.ca/tuitiontrail/",
+      "related_label": "Compare tuition · Tuition Trail",
+      "source_id": "canada",
+      "kind": "Canadian data",
+      "download_kind": "file",
+      "download_name": "37100003-eng.zip",
+      "size_bytes": 46170,
+      "checksums": [],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
       "error": null
     },
     {
@@ -291,9 +810,38 @@
           "file": "archlinux-2026.12.01-x86_64.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "183b68f910ff6d73eaac7e06d65042324b09c413",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-dvd:8d17fab43725a4fa",
+      "title": "debian-13.8.0-amd64-DVD-1.iso",
+      "kind": "Linux",
+      "provider": "Debian DVD",
+      "source_id": "debian-dvd",
+      "source_url": "https://cdimage.debian.org/debian-cd/current/amd64/bt-dvd/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current/amd64/bt-dvd/debian-13.8.0-amd64-DVD-1.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3964551168,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current/amd64/bt-dvd/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "971a58f2dc7468bbefda667074d18703f7437e92ac375e5f2047d2fbed1c41a0",
+          "file": "debian-13.8.0-amd64-DVD-1.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "b5641b50d87b711136979587924e52778339e700",
       "file_count": 1,
       "availability": "available",
       "http_status": 200,
@@ -320,8 +868,8 @@
           "file": "debian-13.8.0-amd64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "e75a1a6b922815d64cfa9b8904208d3a85143495",
       "file_count": 1,
       "availability": "available",
@@ -349,8 +897,8 @@
           "file": "debian-13.8.0-arm64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "44f71fbaab6c1d4293944613b83e93da21e7a92e",
       "file_count": 1,
       "availability": "available",
@@ -378,9 +926,270 @@
           "file": "debian-edu-13.8.0-amd64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "3b7bb520cfe58d8d1254c7c1eb1a89970d50b9cb",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:9f3990f424d2bcd8",
+      "title": "debian-live-13.8.0-amd64-cinnamon.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-cinnamon.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 4135878656,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "eea22158e45dd7e0fba13bca5ebbcedd0014086464c1e3ae602ec73ae2932be7",
+          "file": "debian-live-13.8.0-amd64-cinnamon.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "e23779c1a508a83aabcf91d85c28b8d5bfb0d5bd",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:a28ca2ec78f8557e",
+      "title": "debian-live-13.8.0-amd64-debian-junior.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-debian-junior.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 4478939136,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "adefd946e8300bc99453a4d6e627f7fa0ecec9f4a143587f60a0d2c494dd79ec",
+          "file": "debian-live-13.8.0-amd64-debian-junior.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "ccadeb88c86c5385ac803bb7db0630709e799f25",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:296e08f435be54da",
+      "title": "debian-live-13.8.0-amd64-gnome.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-gnome.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3821469696,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "2135003cc5d324312720ab26161c1546b5e0a1a382d5e1a18bf0092bdeb7ff9c",
+          "file": "debian-live-13.8.0-amd64-gnome.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "d17271b128b5a2a3b02c95a64a7bd3299c027a3d",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:c51560fbd0739403",
+      "title": "debian-live-13.8.0-amd64-kde.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-kde.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 4206968832,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "6ef2eef1c21766fb9be53c668e4420719e4f0c07c836d9eaad8dcc74ad4dfc91",
+          "file": "debian-live-13.8.0-amd64-kde.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "1047bd92c94ea1270f2d0a2fe2a1d97fb23dbf7d",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:54c39ba6ee771c85",
+      "title": "debian-live-13.8.0-amd64-lxde.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-lxde.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3821469696,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "5a46469506fcda6e992585fccf40383f25719f6a9d89264338d5e48f80bdf1b5",
+          "file": "debian-live-13.8.0-amd64-lxde.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "45ae5e98b2b669beca88e209d563dd86ff793e81",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:64e3749a91e846dc",
+      "title": "debian-live-13.8.0-amd64-lxqt.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-lxqt.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 4014735360,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "eb904ae3b9a823e2d21a89a92989096bcb0e7803bb0218690d823a695595fe44",
+          "file": "debian-live-13.8.0-amd64-lxqt.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "c18484735fc174e0fc455ca9d5338ce62aaea732",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:933ea7f7326dc266",
+      "title": "debian-live-13.8.0-amd64-mate.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-mate.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3981279232,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "f2e3d41920f0e4020c120b85cfb15c452e2481dfa397aa1487daa42e2e208c76",
+          "file": "debian-live-13.8.0-amd64-mate.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "a8cd010f9e3777bace8f67590c1028cf3ea90b49",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:03e196c09640e1d6",
+      "title": "debian-live-13.8.0-amd64-standard.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-standard.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 2024095744,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "fc9822eea307a45ad3ff0ab4649c977658710c681cadbf2ae5efef4347c67394",
+          "file": "debian-live-13.8.0-amd64-standard.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "e4c8fa2c0076410ce707c785082acccbe870eeda",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "debian-live:76ff126b174bd33d",
+      "title": "debian-live-13.8.0-amd64-xfce.iso",
+      "kind": "Linux",
+      "provider": "Debian live desktops",
+      "source_id": "debian-live",
+      "source_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/debian-live-13.8.0-amd64-xfce.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3847454720,
+      "license_label": "Individual package licences; installer may include non-free firmware",
+      "license_url": "https://www.debian.org/legal/licenses/",
+      "checksum_url": "https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "99e40aa5a1602454f28042a1199852e90c283182f29ba3736cb4f3f0fe174dae",
+          "file": "debian-live-13.8.0-amd64-xfce.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "399011ce31fdff1b0d46b334167e1c53048332fe",
       "file_count": 1,
       "availability": "available",
       "http_status": 200,
@@ -407,9 +1216,125 @@
           "file": "debian-mac-13.8.0-amd64-netinst.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "e65adb81c4598503c45376251b1d935757c3b21a",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "kubuntu:6a133ad73183255e",
+      "title": "kubuntu-26.04-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Kubuntu",
+      "source_id": "kubuntu",
+      "source_url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/kubuntu-26.04-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 5068847104,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "95ce9cf68f13015b9a88bd1ef86fcf7eda77c99979fda48c69e28aa0a84f88ac",
+          "file": "kubuntu-26.04-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "8c3e3376d945ec50487b2b49a690f4eb8af49cdf",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "kubuntu:55445d2271527f4a",
+      "title": "kubuntu-26.04.1-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Kubuntu",
+      "source_id": "kubuntu",
+      "source_url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/kubuntu-26.04.1-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 5072990208,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/kubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "831e4d4bb85098339ba43d3502cd6619b27e76daf37246a084cd68a6413090b8",
+          "file": "kubuntu-26.04.1-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "7751f52345b9a0b4bc03782611b9e676d63ce294",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "lubuntu:efb0b276f342ff4f",
+      "title": "lubuntu-26.04-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Lubuntu",
+      "source_id": "lubuntu",
+      "source_url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/lubuntu-26.04-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3918290944,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "a9eef9e75c139caa428d11799f681e2d29e6ba7e22aa045d9a64599d45cd12ff",
+          "file": "lubuntu-26.04-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "e3fbc63821098e11d5be6230b737765980ac354d",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "lubuntu:11fc6414acf79c66",
+      "title": "lubuntu-26.04.1-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Lubuntu",
+      "source_id": "lubuntu",
+      "source_url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/lubuntu-26.04.1-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3927552000,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/lubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "a8038585420f2270845549c6f493e0ec98e68d4b2c49571cbe500a4b5fab3062",
+          "file": "lubuntu-26.04.1-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "aabb2304138444112c2189a5916067b8791d37d5",
       "file_count": 1,
       "availability": "available",
       "http_status": 200,
@@ -436,8 +1361,8 @@
           "file": "ubuntu-26.04-desktop-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "dafc8c076ca2f3ed376eeae7c76a0d6be2415c45",
       "file_count": 1,
       "availability": "available",
@@ -465,8 +1390,8 @@
           "file": "ubuntu-26.04-live-server-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "e1fc140a6391357fa1cf08ddb70274f9c05eb88b",
       "file_count": 1,
       "availability": "available",
@@ -494,8 +1419,8 @@
           "file": "ubuntu-26.04.1-desktop-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "5b1e0d988fc7a0c9e99bd852071681a59974b39f",
       "file_count": 1,
       "availability": "available",
@@ -523,12 +1448,423 @@
           "file": "ubuntu-26.04.1-live-server-amd64.iso"
         }
       ],
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "infohash": "e4f19cf636409b72571766c2ae89c98fc21a109d",
       "file_count": 1,
       "availability": "available",
       "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ubuntu-budgie:42b3fb336797989f",
+      "title": "ubuntu-budgie-26.04-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Ubuntu Budgie",
+      "source_id": "ubuntu-budgie",
+      "source_url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/ubuntu-budgie-26.04-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 4121487360,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "cbdebfa6517d6f64ecc07f6b91a672cf623e1f378b1b92c6e2d27bd7c8b6ca42",
+          "file": "ubuntu-budgie-26.04-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "f767f53c6c17aa80aaf8485683de4b765b62259b",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ubuntu-budgie:3de7aaf8b623ed32",
+      "title": "ubuntu-budgie-26.04.1-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Ubuntu Budgie",
+      "source_id": "ubuntu-budgie",
+      "source_url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/ubuntu-budgie-26.04.1-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 4127838208,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "a0a712266e536246786a4e29f6d0d7328326b9b4b54f746202a8575208c23921",
+          "file": "ubuntu-budgie-26.04.1-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "5a3971c963393a0d6a93106fa16c645843fc554d",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ubuntustudio:f4565f8c44429e58",
+      "title": "ubuntustudio-26.04-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Ubuntu Studio",
+      "source_id": "ubuntustudio",
+      "source_url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/ubuntustudio-26.04-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 7141033984,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "900e75b0c40875d4e7c223788a94fd6cb908058780a4484c64cea5807ce3d5e0",
+          "file": "ubuntustudio-26.04-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "2635ba4c8db25fab96c28d9adb47b607e28e43b6",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ubuntustudio:1392c172fd643fed",
+      "title": "ubuntustudio-26.04.1-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Ubuntu Studio",
+      "source_id": "ubuntustudio",
+      "source_url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/ubuntustudio-26.04.1-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 7127195648,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "2b25d06203c8a2f60da23e20e3afd1fa400f8ff8104fd074c1b7e49fc3768084",
+          "file": "ubuntustudio-26.04.1-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "d738c3042effc632f5dc224c1c319d753ab8fee1",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "xubuntu:a1de0647c51e7101",
+      "title": "xubuntu-26.04-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Xubuntu",
+      "source_id": "xubuntu",
+      "source_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/xubuntu-26.04-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 5183416320,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "ae030dbd99426a4c7b2d1c96731e0f435ec9d18f6a28c9e76f077dd5f46364bc",
+          "file": "xubuntu-26.04-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "5030b3d1c3e802dd0f7b06833f7659c171a2449a",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "xubuntu:6a5d174ec4771c06",
+      "title": "xubuntu-26.04-minimal-amd64.iso",
+      "kind": "Linux",
+      "provider": "Xubuntu",
+      "source_id": "xubuntu",
+      "source_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/xubuntu-26.04-minimal-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3225190400,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "5807130e296adfba785678fa048cf9d351b11d7ac52fb02cf87dc57b7c4d66e3",
+          "file": "xubuntu-26.04-minimal-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "08978342a032a9e7afd886075c9306a8573dff57",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "xubuntu:c5aff2f67fd22a00",
+      "title": "xubuntu-26.04.1-desktop-amd64.iso",
+      "kind": "Linux",
+      "provider": "Xubuntu",
+      "source_id": "xubuntu",
+      "source_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/xubuntu-26.04.1-desktop-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 5186390016,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "0cd5160f72ae6b7a26be7a29248b60cbd579b9e6aa8fbd274e95264da0ade43d",
+          "file": "xubuntu-26.04.1-desktop-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "f27a4e4455123e71d411b3941a7d68dfb098354f",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "xubuntu:6319020dc08ed34d",
+      "title": "xubuntu-26.04.1-minimal-amd64.iso",
+      "kind": "Linux",
+      "provider": "Xubuntu",
+      "source_id": "xubuntu",
+      "source_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/xubuntu-26.04.1-minimal-amd64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3232614400,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "f057788b4597321fd13b8daa54fd4492de1b39a1c35372e7fa8d73f77dc109ff",
+          "file": "xubuntu-26.04.1-minimal-amd64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "564961ad9297d5689ba94dd4e6d5ad258d9cc1ff",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "xubuntu:a649ee0415e4e9c1",
+      "title": "xubuntu-26.04.1-minimal-riscv64.iso",
+      "kind": "Linux",
+      "provider": "Xubuntu",
+      "source_id": "xubuntu",
+      "source_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/",
+      "description": "Official distribution torrent. Check the finished installer against the publisher’s checksum and signature.",
+      "download_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/xubuntu-26.04.1-minimal-riscv64.iso.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 3102081024,
+      "license_label": "Distribution packages have individual licences; official redistribution terms",
+      "license_url": "https://ubuntu.com/legal/intellectual-property-policy",
+      "checksum_url": "https://cdimage.ubuntu.com/xubuntu/releases/26.04/release/SHA256SUMS",
+      "checksums": [
+        {
+          "algorithm": "SHA-256",
+          "value": "7a0222d39bbeb58afc388d5340dfa0246ceb274b2053212b660b699094beb12d",
+          "file": "xubuntu-26.04.1-minimal-riscv64.iso"
+        }
+      ],
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "infohash": "e09bc7b2862904908b03e9695762deeaaa056105",
+      "file_count": 1,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "zenodo:3663630",
+      "title": "A deep learning reconstruction of mass balance series for all glaciers in the French Alps: 1967-2015",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/3663630",
+      "description": "Glacier surface mass balance (SMB) data are crucial to understand and quantify the regional effects of climate on glaciers and the high-mountain water cycle, yet observations cover only a small fraction of glaciers in the world. We present a dataset of annual glacier-wide surface mass balance of all the glaciers in the French Alps for the 1967-2015 period. This dataset has been reconstructed using",
+      "download_url": "https://zenodo.org/api/records/3663630/files/G006285E44903N_3435_SMB.csv/content",
+      "download_kind": "file",
+      "download_name": "G006285E44903N_3435_SMB.csv",
+      "size_bytes": 896,
+      "record_size_bytes": 821433,
+      "record_file_count": 662,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "G006285E44903N_3435_SMB.csv",
+          "value": "5e3d17f88b6faa638b04b36cb125c827"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/3663630",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:10037629",
+      "title": "A Global Forest Burn Severity Dataset from Landsat Imagery (2003–2016)",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/10037629",
+      "description": "Global Forest Burn Severity database provides information on the amounts of biomass that are consumed by wildfire between 2003 and 2016. Based on the Global Fire Atlas product, when and where forest fires occurred during that period are firstly determined and then overlay the available Landsat surface reflectance products to obtain pre-fire and post-fire normalized burn ratios (NBRs) for each burn",
+      "download_url": "https://zenodo.org/api/records/10037629/files/README.txt/content",
+      "download_kind": "file",
+      "download_name": "README.txt",
+      "size_bytes": 1444,
+      "record_size_bytes": 27597542810,
+      "record_file_count": 28,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "README.txt",
+          "value": "5374c6e966ddb62534665d956248e4f5"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/10037629",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:5950000",
+      "title": "BirdVox-ANAFCC: A dataset for American Northeast Avian Flight Call Classification",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/5950000",
+      "description": "BirdVox-ANAFCC: A dataset for American Northeast Avian Flight Call Classification =============================================================== Version 2.0, February 2022. https://wp.nyu.edu/birdvox Description --------------- BirdVox-ANAFCC is a dataset of short audio waveforms, each of them containing a flight call from one of 14 birds of North America: four American sparrows, one cardinal, tw",
+      "download_url": "https://zenodo.org/api/records/5950000/files/additional-v2_1-4-0_original.h5/content",
+      "download_kind": "file",
+      "download_name": "additional-v2_1-4-0_original.h5",
+      "size_bytes": 8344,
+      "record_size_bytes": 5753469228,
+      "record_file_count": 162,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "additional-v2_1-4-0_original.h5",
+          "value": "b93d2dca1404080281f2f3d4643716aa"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/5950000",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:3946235",
+      "title": "Churches, Arks of Migratory Narratives: A Comparative Study of the Greek-Orthodox Religioscapes in Germany and Great Britain",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/3946235",
+      "description": "GO Religioscapes The present research project deals with the Greek and Greek-Cypriot migrant communities in Germany and Britain, with reference to the religiocultural evidence found in the public sphere, which illustrate the particularities of their establishment and integration in the receiving country. As regards the Greek Gastarbeiter, they identified their communities with their parishes as th",
+      "download_url": "https://zenodo.org/api/records/3946235/files/100_9124.jpg/content",
+      "download_kind": "file",
+      "download_name": "100_9124.jpg",
+      "size_bytes": 660011,
+      "record_size_bytes": 8876298788,
+      "record_file_count": 2386,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "100_9124.jpg",
+          "value": "4e5a8f51432ff006c57f3e79abc1902b"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/3946235",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:17573252",
+      "title": "Data products associated with \"Seasonal progression of melt and snowlines in Alaska from SAR reveals impacts of warming\"",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/17573252",
+      "description": "Data for: Wells, A., Rounce, D.R. & Fahnestock, M. Seasonal progression of melt and snowlines in Alaska from SAR reveals impacts of warming. npj Clim Atmos Sci 9 , 95 (2026). https://doi.org/10.1038/s41612-026-01321-y The associated files contain csv files of binned backscatter, melt extent, and snowline time series for 3,023 glaciers in Alaska (99% of glaciers >2 sq. km). Folders are zipped into ",
+      "download_url": "https://zenodo.org/api/records/17573252/files/regional_me_sl.zip/content",
+      "download_kind": "file",
+      "download_name": "regional_me_sl.zip",
+      "size_bytes": 1181501,
+      "record_size_bytes": 11726477187,
+      "record_file_count": 78,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "regional_me_sl.zip",
+          "value": "04a8c7eecc44a5423fb3608ef4d62b07"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/17573252",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
       "error": null
     },
     {
@@ -555,38 +1891,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/11237258",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
-      "availability": "available",
-      "http_status": 206,
-      "error": null
-    },
-    {
-      "id": "zenodo:7719717",
-      "title": "Global MHD simulation of the interaction of a solar wind discontinuity with Earth's magnetopause on April 10, 2005",
-      "kind": "Research data",
-      "provider": "Zenodo",
-      "source_id": "zenodo",
-      "source_url": "https://zenodo.org/records/7719717",
-      "description": "Magnetic field (nT) and plasma beta datasets from a global MHD simulation of the interaction of a solar wind discontinuity with Earth's magnetopause on April 10, 2005. The data are in MHD coordinates such as i = -X GSE j = -Y GSE k = Z GSE and are written in ASCII vtk format ready to be displayed with ParaView (www.paraview.org). Only a small volume of the simulation is provided (-20.0 5.0, -10 10",
-      "download_url": "https://zenodo.org/api/records/7719717/files/lws003s.01615_BETA.vtk/content",
-      "download_kind": "file",
-      "download_name": "lws003s.01615_BETA.vtk",
-      "size_bytes": 14138846,
-      "record_size_bytes": 22687498226,
-      "record_file_count": 841,
-      "license_label": "CC-BY-4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "checksums": [
-        {
-          "algorithm": "MD5",
-          "file": "lws003s.01615_BETA.vtk",
-          "value": "64c6fa21651db29121147b3abf5ff586"
-        }
-      ],
-      "checksum_url": "https://zenodo.org/records/7719717",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -615,38 +1921,188 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/17602505",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
     },
     {
-      "id": "zenodo:24757378",
-      "title": "MADYS: the Manifold Age Determination for Young Stars | Full model database",
+      "id": "zenodo:21654811",
+      "title": "Mammal Diversity Database",
       "kind": "Research data",
       "provider": "Zenodo",
       "source_id": "zenodo",
-      "source_url": "https://zenodo.org/records/24757378",
-      "description": "Complete database of stellar and substellar evolutionary models employed in the Manifold Age Determination for Young Stars (MADYS). For a description of the tool, please refer to the main paper. For a detailed description of individual files, it is advised to use the ad-hoc functions provided within the published package. Bibliographic reference: Astronomy & Astrophysics, 666, A15 GitHub repositor",
-      "download_url": "https://zenodo.org/api/records/24757378/files/B97.zip/content",
+      "source_url": "https://zenodo.org/records/21654811",
+      "description": "Accurate taxonomy is central to the study of biological diversity, as it provides the needed evolutionary framework for taxon sampling and interpreting results. While the number of recognized species in the class Mammalia has increased through time, tabulation of those increases has relied on the sporadic release of revisionary compendia like the Mammal Species of the World (MSW) series. Here, we ",
+      "download_url": "https://zenodo.org/api/records/21654811/files/release.toml/content",
       "download_kind": "file",
-      "download_name": "B97.zip",
-      "size_bytes": 4359,
-      "record_size_bytes": 3331339864,
-      "record_file_count": 14,
+      "download_name": "release.toml",
+      "size_bytes": 544,
+      "record_size_bytes": 79314862,
+      "record_file_count": 7,
       "license_label": "CC-BY-4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "checksums": [
         {
           "algorithm": "MD5",
-          "file": "B97.zip",
-          "value": "5a1f36d539ef30393a6e478d713ef4b6"
+          "file": "release.toml",
+          "value": "6670ccf2f7ff84134866813a89a22c4e"
         }
       ],
-      "checksum_url": "https://zenodo.org/records/24757378",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checksum_url": "https://zenodo.org/records/21654811",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:4501622",
+      "title": "Open-source projects with file-level migrations from Java to Kotlin",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/4501622",
+      "description": "Set of open-source applications hosted on GitHub that have performed file-level migrations from Java to Kotlin",
+      "download_url": "https://zenodo.org/api/records/4501622/files/detunized=UnfuckJs.zip/content",
+      "download_kind": "file",
+      "download_name": "detunized=UnfuckJs.zip",
+      "size_bytes": 49649,
+      "record_size_bytes": 41449964271,
+      "record_file_count": 1357,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "detunized=UnfuckJs.zip",
+          "value": "a30354bcd0e7ccaeb38ccdd479e1d2ea"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/4501622",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:8381129",
+      "title": "Physical, Social, and Biological Attributes for Improved Understanding and Prediction of Wildfires: FPA FOD-Attributes Dataset",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/8381129",
+      "description": "Wildfires are increasingly impacting social and environmental systems in the United States. The ability to mitigate the undesirable effects of wildfires increases with the understanding of the social, physical, and biological conditions that co-occurred with or caused the wildfire ignitions and contributed to the wildfire impacts. To this end, we developed the FPA FOD-Attributes dataset, which aug",
+      "download_url": "https://zenodo.org/api/records/8381129/files/1997_FPA_FOD_cons.csv/content",
+      "download_kind": "file",
+      "download_name": "1997_FPA_FOD_cons.csv",
+      "size_bytes": 125509597,
+      "record_size_bytes": 10050009660,
+      "record_file_count": 30,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "1997_FPA_FOD_cons.csv",
+          "value": "a4c1d53d54c6e6fb0a8b2e7c622688df"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/8381129",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:3964574",
+      "title": "Point Abbaye Stopover Habitat Monitoring Audio Files",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/3964574",
+      "description": "Audio files from passive acoustic monitoring of bird migration stopover habitat. Files were created during a 2019 field season on the Point Abbaye peninsula in Baraga County, Michigan, USA. See 001README.txt for more details about the origin of audio files.",
+      "download_url": "https://zenodo.org/api/records/3964574/files/001README.txt/content",
+      "download_kind": "file",
+      "download_name": "001README.txt",
+      "size_bytes": 3455,
+      "record_size_bytes": 25132790179,
+      "record_file_count": 3195,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "001README.txt",
+          "value": "2ab8a999032b2241445ecd6a3598c1d9"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/3964574",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:7971187",
+      "title": "Processing of MODIS-Aqua data with Self-Organizing Maps NeuroVaria method for the southern canary upwelling system",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/7971187",
+      "description": "Abstract This ocean color dataset is derived from MODIS_Aqua sensor measurements covering the Southern Canary upwelling system. The raw L1A measurements were downloaded from NASA's Ocean Color web site and then processed using the Ocean Biology Processing Group's (OBPG) Multi-Sensor Level-1 to Level-2 (MSL12) code. The l2gen program, based on its standard process, generates Level-2 parameters cons",
+      "download_url": "https://zenodo.org/api/records/7971187/files/SOM-NV-A2003176135000.nc/content",
+      "download_kind": "file",
+      "download_name": "SOM-NV-A2003176135000.nc",
+      "size_bytes": 308743,
+      "record_size_bytes": 69634748442,
+      "record_file_count": 5502,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "SOM-NV-A2003176135000.nc",
+          "value": "c28493f89aba76439af1e28453502015"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/7971187",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:7743187",
+      "title": "Remote Sensing based Sea Surface partial pressure of CO2 (pCO2) and air-sea CO2 flux (FCO2) in the South China Sea (2003-2019)",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/7743187",
+      "description": "The South China Sea (SCS) is one of the largest marginal seas worldwide. It includes a river-dominated, highly productive marginal sea on the north shelf and a wide, oligotrophic ocean-dominated basin with various dynamic sub-regions. Based on an in situ seawater partial pressure of CO 2 ( p CO 2 ) datasets of 44 cruises/legs collected for the last two decades in the SCS, we proposed a seawater p ",
+      "download_url": "https://zenodo.org/api/records/7743187/files/SCS_pCO2_monthly_1km_201101.nc/content",
+      "download_kind": "file",
+      "download_name": "SCS_pCO2_monthly_1km_201101.nc",
+      "size_bytes": 3758937,
+      "record_size_bytes": 2796629402,
+      "record_file_count": 408,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "SCS_pCO2_monthly_1km_201101.nc",
+          "value": "01f67ebce415c556eed78cffe367e011"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/7743187",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -675,8 +2131,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/7142456",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -705,8 +2161,38 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/24309825",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:13834057",
+      "title": "SeasFire Cube: A Global Dataset for Seasonal Fire Modeling in the Earth System",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/13834057",
+      "description": "The SeasFire Cube is a scientific datacube for seasonal fire forecasting around the globe . Apart from seasonal fire forecasting, which is the aim of the SeasFire project, the datacube can be used for several other tasks. For example, it can be used to model teleconnections and memory effects in the earth system. Additionally, it can be used to model emissions from wildfires and the evolution of w",
+      "download_url": "https://zenodo.org/api/records/13834057/files/CHANGELOG_seasfire_v0.4%20.pdf/content",
+      "download_kind": "file",
+      "download_name": "CHANGELOG_seasfire_v0.4 .pdf",
+      "size_bytes": 40273,
+      "record_size_bytes": 43937224859,
+      "record_file_count": 2,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "CHANGELOG_seasfire_v0.4 .pdf",
+          "value": "81cc80e23e091647386224d347100ecc"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/13834057",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -735,8 +2221,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/14738271",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -765,8 +2251,68 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/17988559",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:1627380",
+      "title": "SMAP L1B Brightness Temperatures Arctic",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/1627380",
+      "description": "This is a data set of polarised brightness temperatures (TBs) from the L-band (1.4 GHz) passive microwave sensor flying onboard the Soil Moisture Active Passive (SMAP) satellite. The data set was produced to enable a consistent combination of TBs from SMAP with those measured by the SMOS (Soil Moisture and Ocean Salinity) mission. It is based on the version 3 SMAP L1B brightness temperatures (Piep",
+      "download_url": "https://zenodo.org/api/records/1627380/files/Latlon_e12.5.nc/content",
+      "download_kind": "file",
+      "download_name": "Latlon_e12.5.nc",
+      "size_bytes": 3920396,
+      "record_size_bytes": 11265911780,
+      "record_file_count": 1150,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "Latlon_e12.5.nc",
+          "value": "52d8d60103b99abb9f55a3e0280c57e3"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/1627380",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:1631762",
+      "title": "SMOS Brightness Temperatures at 40° incidence angle Arctic",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/1631762",
+      "description": "This is a data set of polarised brightness temperatures (TBs) at 40° incidence angle from the L-band (1.4 GHz) passive microwave sensor flying onboard the Soil Moisture and Ocean Salinity (SMOS) mission. The data set was produced to enable a consistent combination of TBs from SMOS with those measured by the SMAP (Soil Moisture Active Passive) satellite. It is based on the version v620 SMOS L1C bri",
+      "download_url": "https://zenodo.org/api/records/1631762/files/Latlon_e12.5.nc/content",
+      "download_kind": "file",
+      "download_name": "Latlon_e12.5.nc",
+      "size_bytes": 3920396,
+      "record_size_bytes": 13565164040,
+      "record_file_count": 1154,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "Latlon_e12.5.nc",
+          "value": "52d8d60103b99abb9f55a3e0280c57e3"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/1631762",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -795,8 +2341,68 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/4265393",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:17096311",
+      "title": "Spatially-distributed SAR backscatter animations for Alaska glaciers (D through G)",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/17096311",
+      "description": "",
+      "download_url": "https://zenodo.org/api/records/17096311/files/Godwin_08502.zip/content",
+      "download_kind": "file",
+      "download_name": "Godwin_08502.zip",
+      "size_bytes": 6570608,
+      "record_size_bytes": 2514905037,
+      "record_file_count": 77,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "Godwin_08502.zip",
+          "value": "733e1d4e743b53694f9ce4f0bfeb8f39"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/17096311",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:17096339",
+      "title": "Spatially-distributed SAR backscatter animations for Alaska glaciers (H through N)",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/17096339",
+      "description": "",
+      "download_url": "https://zenodo.org/api/records/17096339/files/Island_06841.zip/content",
+      "download_kind": "file",
+      "download_name": "Island_06841.zip",
+      "size_bytes": 6755995,
+      "record_size_bytes": 3403945136,
+      "record_file_count": 86,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "Island_06841.zip",
+          "value": "1db9fcf69e348efb14c28e8f6df46679"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/17096339",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -825,8 +2431,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/7468367",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -855,8 +2461,128 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/3715549",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:4090228",
+      "title": "Turbulence profiles from the R/V Sanna cruise to Northwest Greenland fjords, August 11-31, 2016",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/4090228",
+      "description": "The data set contains micro-scale turbulence measurements from six fjords along northwestern Greenland carried out on the R/V Sanna cruise in August 2016. The data set is described and analysed in: Bendtsen, J., Rysgaard, S., Carlson, D. F., Meire, L., & Sejr, M. K. (2021). Vertical mixing in stratified fjords near tidewater outlet glaciers along Northwest Greenland. Journal of Geophysical Researc",
+      "download_url": "https://zenodo.org/api/records/4090228/files/VMP_213_1_eps.out.gz/content",
+      "download_kind": "file",
+      "download_name": "VMP_213_1_eps.out.gz",
+      "size_bytes": 341,
+      "record_size_bytes": 226548059,
+      "record_file_count": 314,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "VMP_213_1_eps.out.gz",
+          "value": "176cf0ec903aa642794b72e709f50441"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/4090228",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:3369130",
+      "title": "Uncorrected inertial navigation dataset collected on board the R/V Akademik Tryoshnikov during the austral summer of 2016/2017 as part of the Antarctic Circumnavigation Expedition (ACE).",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/3369130",
+      "description": "Dataset abstract A HYDRINS Inertial Navigation System (INS) was installed on the R/V Akademik Tryoshnikov during the austral summer of 2016/2017 as it circumnavigated Antarctica as part of the Antarctic Circumnavigation Expedition (ACE). This dataset is uncorrected and as-was recorded and covers the period from November 2016 – April 2017. Data files are provided in text format which can be used in",
+      "download_url": "https://zenodo.org/api/records/3369130/files/data_file_header.txt/content",
+      "download_kind": "file",
+      "download_name": "data_file_header.txt",
+      "size_bytes": 3209,
+      "record_size_bytes": 3671860009,
+      "record_file_count": 2822,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "data_file_header.txt",
+          "value": "58b4488728a34360e84a1e2addff7724"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/3369130",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:7971584",
+      "title": "USHAP: Big Data Seamless 1 km Ground-level Black Carbon Dataset for the United States",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/7971584",
+      "description": "USHAP (USHighAirPollutants) is one of the series of long-term, full-coverage, high-resolution, and high-quality datasets of ground-level air pollutants for the United States. It is generated from the big data (e.g., ground-based measurements, satellite remote sensing products, atmospheric reanalysis, and model simulations) using artificial intelligence by considering the spatiotemporal heterogenei",
+      "download_url": "https://zenodo.org/api/records/7971584/files/nc2geotiff%20codes.zip/content",
+      "download_kind": "file",
+      "download_name": "nc2geotiff codes.zip",
+      "size_bytes": 3186,
+      "record_size_bytes": 28512979374,
+      "record_file_count": 65,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "nc2geotiff codes.zip",
+          "value": "db1c4506b1e4fa37b38a50dbb6e8b5a3"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/7971584",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
+      "availability": "available",
+      "http_status": 206,
+      "error": null
+    },
+    {
+      "id": "zenodo:7884640",
+      "title": "USHighPM₂.₅: Daily Seamless 1 km Ground-Level PM₂.₅ Dataset for the United States (2000–Present)",
+      "kind": "Research data",
+      "provider": "Zenodo",
+      "source_id": "zenodo",
+      "source_url": "https://zenodo.org/records/7884640",
+      "description": "USHighPM 2.5 is part of a series of long-term, seamless, high-resolution, and high-quality datasets of air pollutants for the United States (i.e., USHighAirPollutants, USHAP). It is generated from big data sources (e.g., ground-based measurements, satellite remote sensing products, atmospheric reanalysis, and model simulations) using artificial intelligence, taking into account the spatiotemporal ",
+      "download_url": "https://zenodo.org/api/records/7884640/files/nc2geotiff%20codes.zip/content",
+      "download_kind": "file",
+      "download_name": "nc2geotiff codes.zip",
+      "size_bytes": 3186,
+      "record_size_bytes": 31337804822,
+      "record_file_count": 65,
+      "license_label": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": [
+        {
+          "algorithm": "MD5",
+          "file": "nc2geotiff codes.zip",
+          "value": "db1c4506b1e4fa37b38a50dbb6e8b5a3"
+        }
+      ],
+      "checksum_url": "https://zenodo.org/records/7884640",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null
@@ -885,8 +2611,8 @@
         }
       ],
       "checksum_url": "https://zenodo.org/records/3908291",
-      "checked_at": "2026-12-04T12:22:25.642653Z",
-      "metadata_checked_at": "2026-12-04T12:22:25.642653Z",
+      "checked_at": "2026-12-04T18:38:35.119413Z",
+      "metadata_checked_at": "2026-12-04T18:38:35.119413Z",
       "availability": "available",
       "http_status": 206,
       "error": null

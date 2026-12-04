@@ -22,6 +22,18 @@ class RefreshTests(unittest.TestCase):
   item={'download_url':'https://archive.org/download/a/a.torrent','download_kind':'torrent'}
   with patch.object(r,'request',side_effect=r.HTTPError(item['download_url'],404,'not found',None,None)):
    self.assertEqual(r.check_download(item)['availability'],'unavailable');self.assertEqual(item['http_status'],404)
+ def test_partial_download_uses_full_size_and_rejects_false_zip(self):
+  from unittest.mock import MagicMock
+  response=MagicMock(status=206,headers={'Content-Range':'bytes 0-63/12000'})
+  response.url='https://www150.statcan.gc.ca/example.zip'
+  response.read.return_value=b'PK'+b'0'*62
+  item=dict(download_url=response.url,download_name='example.zip',source_id='canada')
+  with patch.object(r.OPENER,'open') as get:
+   get.return_value.__enter__.return_value=response
+   self.assertEqual(r.check_download(item)['size_bytes'],12000)
+   response.read.assert_called_once_with(64)
+   response.read.return_value=b'error'
+   self.assertEqual(r.check_download(item)['availability'],'unverified')
  def test_html_download_is_rejected(self):
   with patch.object(r,'request',return_value=(b'<html>',200,'text/html')):
    self.assertEqual(r.check_download({'download_url':'https://zenodo.org/x','download_kind':'file'})['availability'],'unverified')

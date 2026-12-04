@@ -8,6 +8,7 @@ import shutil
 import tempfile
 from urllib.parse import urlsplit
 
+from guides import guides
 from search_metadata import add_search_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,6 +76,9 @@ def build(root=ROOT):
             page = page.replace(placeholder, markup if on_coolcode else "")
         if re.search(r"\{\{[A-Z_]+\}\}", page):
             raise ValueError("Unresolved template placeholder in web/index.html")
+        data = json.loads((stage / "data/catalogue.json").read_text())
+        counter = reporting["{{VISIT_COUNTER}}"] if on_coolcode else ""
+        page = page.replace("<!-- guides -->", guides(stage, data, tool, counter))
         page = add_search_metadata(page, tool)
         index.write_text(page, encoding="utf-8")
         (stage / ".nojekyll").touch()

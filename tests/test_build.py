@@ -48,6 +48,19 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(f'https://coolcode.ca/report/?tool={slug}' in page, enabled)
                 self.assertNotIn("{{", page)
 
+    def test_collection_guides(self):
+        from xml.etree import ElementTree as ET
+        build(self.root)
+        stage = self.root / 'dist'
+        urls = [n.text for n in ET.parse(stage/'sitemap.xml').findall('.//{*}loc')]
+        self.assertEqual(len(urls), 5)
+        for slug in ('linux-torrents','archive-films','research-data','canadian-data'):
+            page = (stage/slug/'index.html').read_text()
+            url = 'https://coolcode.ca/openseed/'+slug+'/'
+            self.assertIn(url,urls)
+            self.assertIn('rel="canonical" href="'+url+'"',page)
+            self.assertIn('../#item=',page)
+
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")
         with self.assertRaises(ValueError): metadata(self.root)

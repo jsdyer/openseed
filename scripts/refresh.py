@@ -9,7 +9,7 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.error import HTTPError
 ROOT=Path(__file__).resolve().parents[1]
 UA='CoolCode-OpenSeed/1.0 (+https://coolcode.ca/openseed/)'
-ALLOWED=('ubuntu.com','debian.org','archlinux.org','pkgbuild.com','archive.org','zenodo.org')
+ALLOWED=('ubuntu.com','debian.org','archlinux.org','pkgbuild.com','archive.org','zenodo.org','www150.statcan.gc.ca','data.edmonton.ca','data.calgary.ca')
 def safe_url(url):
  p=urlsplit(url)
  if p.scheme!='https' or p.username or p.password or p.port not in (None,443) or not p.hostname or not any(p.hostname==d or p.hostname.endswith('.'+d) for d in ALLOWED): raise ValueError('Unapproved source host or non-HTTPS URL')
@@ -20,7 +20,7 @@ OPENER=build_opener(Redirects())
 def request(url,cap=4_000_000,probe=False):
  headers={'User-Agent':UA,'Accept':'*/*'}
  if probe:headers['Range']='bytes=0-0'
- with OPENER.open(Request(safe_url(url),headers=headers),timeout=25) as r:
+ with OPENER.open(Request(safe_url(url),headers=headers),timeout=45) as r:
   safe_url(r.url)
   body=r.read(1 if probe else cap+1)
   if len(body)>cap:raise ValueError('Metadata exceeds the bounded response size')
@@ -71,14 +71,45 @@ def torrent_metadata(raw):
  if not lengths or any(not isinstance(n,int) or n<0 for n in lengths):raise ValueError('Invalid payload sizes')
  names=['/'.join(p.decode('utf8',errors='replace') for p in f.get(b'path',[]) if isinstance(p,bytes)) for f in files] if isinstance(files,list) else [info.get(b'name',b'').decode('utf8',errors='replace')]
  return {'size_bytes':sum(lengths),'infohash':hashlib.sha1(raw[info_span[0]:info_span[1]]).hexdigest(),'file_count':len(lengths),'payload_names':names}
+def canada_items(config,now):
+ out=[]
+ for entry in config:
+  name=Path(urlsplit(safe_url(entry['download_url'])).path).name
+  out.append(dict(entry,id='ca:'+entry['id'],source_id='canada',kind='Canadian data',
+                  download_kind='file',download_name=name,size_bytes=None,checksums=[],
+                  checked_at=now,metadata_checked_at=now))
+ return out
+
+def canada_probe(item):
+ # Check a small prefix and read the full size only from an explicit server header.
+ url=safe_url(item['download_url'])
+ req=Request(url,headers={'User-Agent':UA,'Range':'bytes=0-63','Accept-Encoding':'identity'})
+ with OPENER.open(req,timeout=45) as response:
+  safe_url(response.url)
+  prefix=response.read(64)
+  mime=response.headers.get('Content-Type','').lower()
+  if not prefix or 'html' in mime or prefix.lstrip().startswith(b'<'):
+   raise ValueError('Expected a public data file')
+  if item['download_name'].endswith('.zip') and not prefix.startswith(b'PK'):
+   raise ValueError('Expected ZIP header')
+  match=re.fullmatch(r'bytes 0-\d+/(\d+)',response.headers.get('Content-Range',''))
+  size=match[1] if match else response.headers.get('Content-Length','') if response.status==200 else ''
+  if size.isdecimal():item['size_bytes']=int(size)
+  item.update(availability='available',http_status=response.status,error=None)
+  return item
+
 def check_download(item):
  try:
+  if item.get('source_id')=='canada':return canada_probe(item)
   body,status,ctype=request(item['download_url'],probe=item['download_kind']!='torrent')
   if 'text/html' in ctype.lower():raise ValueError('Download returned an HTML page')
   if item['download_kind']=='torrent':item.update(torrent_metadata(body))
   elif not body:raise ValueError('Download returned no bytes')
   item.update(availability='available',http_status=status,error=None)
- except HTTPError as e:item.update(availability='unavailable',http_status=e.code,error=f'HTTP {e.code}')
+ except HTTPError as e:
+  refused=e.code in (401,403,429)
+  item.update(availability='unverified' if refused else 'unavailable',http_status=e.code,
+              error=f'HTTP {e.code} · automated check refused. Try the publisher directly.' if refused else f'HTTP {e.code}')
  except Exception as e:item.update(availability='unverified',http_status=None,error=type(e).__name__)
  return item
 
@@ -122,8 +153,9 @@ def archive_item(identifier,config,now):
  return {'id':'ia:'+identifier,'title':str(title),'kind':'Archive media','provider':'Internet Archive','source_id':'archive','source_url':'https://archive.org/details/'+quote(identifier,safe=''),'description':clean,'download_url':'https://archive.org/download/'+quote(identifier,safe='')+'/'+quote(torrent['name'],safe=''),'download_kind':'torrent','size_bytes':None,'license_label':license_url.rstrip('/').split('creativecommons.org/')[-1],'license_url':license_url.replace('http://','https://',1),'checksums':checks,'checksum_url':'https://archive.org/metadata/'+quote(identifier,safe=''),'checked_at':now,'metadata_checked_at':now}
 
 def zenodo_items(config,limit,now):
- out=[];seen=set()
+ groups=[];seen=set()
  for query in config['queries']:
+  out=[];groups.append(out)
   obj=json_get('https://zenodo.org/api/records/?'+urlencode({'q':query,'size':config['rows'],'sort':'mostdownloaded'}))
   for record in obj.get('hits',{}).get('hits',[]):
    meta=record.get('metadata',{});lic=(meta.get('license') or {}).get('id');files=record.get('files',[])
@@ -133,13 +165,14 @@ def zenodo_items(config,limit,now):
    except ValueError:continue
    checksum=f.get('checksum','');algorithm,_,value=checksum.partition(':');source='https://zenodo.org/records/'+str(record['id'])
    out.append({'id':'zenodo:'+str(record['id']),'title':meta['title'],'kind':'Research data','provider':'Zenodo','source_id':'zenodo','source_url':source,'description':' '.join(html.unescape(re.sub('<[^>]+>',' ',meta.get('description',''))).split())[:400],'download_url':url,'download_kind':'file','download_name':f['key'],'size_bytes':f['size'],'record_size_bytes':sum(x.get('size',0) for x in files),'record_file_count':len(files),'license_label':lic.upper(),'license_url':{'cc-by-4.0':'https://creativecommons.org/licenses/by/4.0/','cc-by-3.0':'https://creativecommons.org/licenses/by/3.0/','cc-by-sa-4.0':'https://creativecommons.org/licenses/by-sa/4.0/','cc0-1.0':'https://creativecommons.org/publicdomain/zero/1.0/'}.get(lic,'https://spdx.org/licenses/'+lic+'.html'),'checksums':[{'algorithm':algorithm.upper(),'file':f['key'],'value':value}] if value else [],'checksum_url':source,'checked_at':now,'metadata_checked_at':now})
-   if len(out)>=limit:return out
- return out
+ # Interleave searches so one topic cannot take every slot.
+ return [g[i] for i in range(max(map(len,groups),default=0)) for g in groups if i<len(g)][:limit]
 
 def collect(config,now):
  limit=config.get('max_items_per_source',12)
  if not 1<=limit<=50:raise ValueError('max_items_per_source must be between 1 and 50')
  tasks=[(s['id'],lambda s=s:linux_items(s,limit,now)) for s in config['linux']]
+ if config.get('canada'):tasks.append(('canada',lambda:canada_items(config['canada'],now)))
  tasks.append(('archive',lambda:[i for i in [archive_item(x,config['archive'],now) for x in config['archive']['ids']] if i]))
  tasks.append(('zenodo',lambda:zenodo_items(config['zenodo'],limit,now)))
  entries=[];sources=[]
