@@ -1,7 +1,7 @@
 {
   "id": "openseed",
   "title": "Open Seed",
-  "description": "Download Canadian tables behind CoolCode charts, official Linux torrents, archive films and open research files. Check sizes, licences and estimated transfer times.",
+  "description": "Find Canadian datasets, Linux torrents, archive films and research files. Compare installer sizes, transfer times, package versions and release support with Distro Pilot.",
   "category": "projects",
   "tags": [
     "Linux",
@@ -15,7 +15,10 @@
     "Ubuntu",
     "Zenodo",
     "Internet Archive",
-    "dial-up"
+    "dial-up",
+    "Distro Pilot",
+    "Linux installer comparison",
+    "Arch Linux"
   ],
   "icon": "package-open",
   "url": "/openseed/",

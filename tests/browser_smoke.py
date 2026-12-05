@@ -35,6 +35,9 @@ def main():
                 assert initial > 5
                 page.locator("#kind").select_option("Linux")
                 assert page.locator(".card").count() > 0
+                page.locator("#speed").select_option("3000")
+                comparison = page.locator('.card a[href*="/distropilot/records/install-images/"]').first
+                assert "speed=3000" in comparison.get_attribute("href")
                 page.locator("#query").fill("Debian amd64")
                 assert page.locator(".card").count() > 0
                 assert "amd64" in page.locator(".card").first.inner_text()

@@ -9,7 +9,7 @@ GUIDES = [
      "Find more federal datasets", "datasetexplorer"),
     ("linux-torrents", "Linux", "Official Linux installer torrents by distribution",
      "For a small Debian installer, try netinst. To try different desktops before installing, browse Debian live images. Check your CPU architecture and the release number on the publisher’s page. Compare the completed image with the publisher’s signed checksums.",
-     "Compare Linux releases in Distro Pilot", "distropilot"),
+     "Compare installer sizes, packages and support in Distro Pilot", "distropilot/records/install-images"),
     ("archive-films", "Archive media", "Download archive films and open animation",
      "Try an early street scene or a short animated film. Open the Internet Archive record to stream a single version where available. A torrent may include several encodings. Check uploader licence claims and any separate music or footage rights before reuse.",
      "Inspect the files in a torrent with Torrent Lens", "torrentlens"),
@@ -44,6 +44,9 @@ def guides(stage, data, tool, counter):
             actions = anchor('Publisher record', item['source_url']) + ' · ' + anchor(item['license_label'], item['license_url'])
             if item.get('related_url'):
                 actions += '<p>' + anchor(item['related_label'], item['related_url']) + '</p>'
+            if kind == 'Linux':
+                comparison = 'https://coolcode.ca/distropilot/records/install-images/?a=' + quote(item['id'], safe='')
+                actions += '<p>' + anchor('Compare this image in Distro Pilot', comparison) + '</p>'
             action = '../#item=' + quote(item['id'], safe='')
             size = f"{item['size_bytes']:,} bytes" if item.get('size_bytes') is not None else 'Size unknown'
             state = {'available':'Link responded','unavailable':'Link unavailable','unverified':'Check inconclusive'}[item['availability']]

@@ -60,6 +60,8 @@ class BuildTests(unittest.TestCase):
             self.assertIn(url,urls)
             self.assertIn('rel="canonical" href="'+url+'"',page)
             self.assertIn('../#item=',page)
+            if slug == 'linux-torrents':
+                self.assertEqual(page.count('/distropilot/records/install-images/?a='), page.count('../#item='))
 
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")

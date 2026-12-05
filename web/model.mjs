@@ -20,3 +20,10 @@ export function orderItems(items,order) {
     return (a.size_bytes-b.size_bytes)*(order==='small'?1:-1);
   });
 }
+
+export function comparisonLink(item,speed='') {
+  if(item.kind!=='Linux')return '';
+  const query=new URLSearchParams({a:item.id});
+  if(speed)query.set('speed',speed);
+  return 'https://coolcode.ca/distropilot/records/install-images/?'+query;
+}

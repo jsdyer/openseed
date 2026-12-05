@@ -1,4 +1,4 @@
-import {safeLink,formatBytes,filterItems,validateCatalogue,csv,transferTime,orderItems} from './model.mjs';
+import {comparisonLink,safeLink,formatBytes,filterItems,validateCatalogue,csv,transferTime,orderItems} from './model.mjs';
 const $=id=>document.getElementById(id);
 const pageSize=12;
 let catalogue=null,visible=[],limit=pageSize,selected='';
@@ -19,6 +19,8 @@ function card(item) {
   const a=text('article','','card');
   a.append(text('div',item.kind+' · '+item.provider,'kind'),text('h2',item.title),text('p',item.description,'description'));
   if(item.related_url)a.append(link(item.related_label+' →',item.related_url,'related'));
+  const comparison=comparisonLink(item,$('speed').value);
+  if(comparison)a.append(link('Compare this image, packages and support in Distro Pilot →',comparison,'related'));
   const d=text('div','','details');
   const torrent=item.download_kind==='torrent';
   d.append(text('p',formatBytes(item.size_bytes)+' · '+(torrent?(item.file_count??'?')+' payload file(s)':'selected file')));

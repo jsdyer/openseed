@@ -3,7 +3,7 @@
 [Browse Open Seed](https://coolcode.ca/openseed/) to find the Canadian source files behind CoolCode, official Linux torrents, openly licensed archive films and downloadable research data with source provenance and dated availability checks.
 
 <!-- coolcode:guide -->
-Try Price Atlas to get the original grocery table and open the price charts side by side. Browse Debian live desktops or vintage films, then pick a connection speed to estimate how long a download could take. Torrent checks cover metadata. Actual transfer time depends on the connection and available peers.
+Pick a Linux image and open its Distro Pilot comparison. Try a 3 Gbps fibre link or dial-up and compare the same files at both speeds. Try Price Atlas to get the original grocery table and open the price charts side by side. Browse Debian live desktops or vintage films, then pick a connection speed to estimate how long a download could take. Torrent checks cover metadata. Actual transfer time depends on the connection and available peers.
 <!-- /coolcode:guide -->
 
 ## Sources and interpretation
@@ -14,6 +14,12 @@ Try Price Atlas to get the original grocery table and open the price charts side
 - Zenodo public research records found by configured searches, filtered to open-access datasets with allowlisted licences. Queries contribute in rotation up to the shared limit. The card selects the smallest file from each record for a lightweight entry point, displays its filename/size/checksum, and separately shows the full record's size and file count. The source page provides all files and citations.
 
 This is not a full catalogue or a recommendation to execute software. There are no embedded torrent clients, seeding, magnet auto-launches, invented live seeder counts or unlicensed-media searches. Academic Torrents was investigated but its feed was unavailable from the collection environment; it is not represented as verified data.
+
+## Distro Pilot links
+
+Each Linux card and the [Linux guide](https://coolcode.ca/openseed/linux-torrents/) link to the [installer comparison](https://coolcode.ca/distropilot/records/install-images/) with the exact public Open Seed item ID. Interactive cards also pass the selected speed. The comparison reads the two CoolCode catalogues, matches release series where possible and links back to the individual download. Package records describe the release repository, which can differ from the contents of an image. The two tools refresh independently.
+
+To add another family, collect its Linux metadata as documented below. In Distro Pilot add the filename rule to `web/images-model.mjs` and test the corresponding repository ID and support scope. Keep speed presets aligned there and in `web/index.html`. New Linux listings get comparison links automatically, including unmatched images with size evidence only. The existing build and deployment steps publish the links with the guide.
 
 ## Verification and scheduling
 
