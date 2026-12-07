@@ -3,8 +3,10 @@
 [Browse Open Seed](https://coolcode.ca/openseed/) to find the Canadian source files behind CoolCode, official Linux torrents, openly licensed archive films and downloadable research data with source provenance and dated availability checks.
 
 <!-- coolcode:guide -->
-Try Anne of Green Gables or zoom in on a Chatham postcard in the [Canadian torrent guide](https://coolcode.ca/openseed/canadian-torrents/). Each original record lets you look for one file before choosing the whole torrent. Pick a Linux image and open its Distro Pilot comparison. Try a 3 Gbps fibre link or dial-up and compare the same files at both speeds. Try Price Atlas to get the original grocery table and open the price charts side by side. Browse Debian live desktops or vintage films, then pick a connection speed to estimate how long a download could take. Torrent checks cover metadata. Actual transfer time depends on the connection and available peers.
+Listen to Anne of Green Gables or zoom in on a Chatham postcard in the Canadian torrent guide. Open the archive record for a single chapter or image. Compare transfer times on fibre and dial-up, explore Linux installers in Distro Pilot or open the grocery table behind Price Atlas. Torrent checks cover metadata. Actual transfer time depends on your connection and available peers.
 <!-- /coolcode:guide -->
+
+[Browse Canadian audiobook and postcard torrents](https://coolcode.ca/openseed/canadian-torrents/)
 
 ## Sources and interpretation
 
