@@ -121,7 +121,33 @@
       "https://creativecommons.org/licenses/by-sa/",
       "https://creativecommons.org/publicdomain/",
       "https://creativecommons.org/licenses/publicdomain/"
-    ]
+    ],
+    "culture": {
+      "anneofgreengables_1607_librivox": {
+        "title": "Anne of Green Gables (Version 7)",
+        "description": "Audiobook · Meet Anne Shirley on Prince Edward Island in Lucy Maud Montgomery’s novel. Try the first chapter on the LibriVox archive page before taking the whole recording."
+      },
+      "bluecastle_2406_librivox": {
+        "title": "The Blue Castle",
+        "description": "Audiobook · The same author who wrote Anne of Green Gables sets this story in Ontario. Listen to Valancy Stirling take charge of her life in this LibriVox reading."
+      },
+      "sunshinesketches_2101_librivox": {
+        "title": "Sunshine Sketches of a Little Town (version 3)",
+        "description": "Audiobook · Spend a day in Mariposa, Stephen Leacock’s fictional Ontario town. This LibriVox recording opens with a portrait of its hotel keeper."
+      },
+      "2396_SWODA": {
+        "title": "River Thames, Chatham, Ont. Canada",
+        "description": "Postcard · Look for the grain building and mill on opposite banks of the Thames in this Chatham view dated 1913. The University of Windsor archive suggests a possible name for the boat."
+      },
+      "3229_SWODA": {
+        "title": "Power House, Chatham, Ont., Canada",
+        "description": "Postcard · See what a power house looked like in Chatham, Ontario. Zoom in on the building in the University of Windsor scan."
+      },
+      "3475_SWODA": {
+        "title": "All Saints Episcopal Church, Windsor, Canada",
+        "description": "Postcard · Look at the streets around All Saints Church in Windsor, Ontario. Open the University of Windsor record for the original postcard description."
+      }
+    }
   },
   "zenodo": {
     "queries": [

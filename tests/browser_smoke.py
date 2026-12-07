@@ -31,6 +31,16 @@ def main():
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
                 page.wait_for_selector(".card")
+                page.locator('#canada a').first.click()
+                page.get_by_role('heading',name='Anne of Green Gables (Version 7)').wait_for()
+                assert page.locator('.card').count()==1
+                page.locator('#canada a[href="./canadian-torrents/"]').click()
+                assert page.locator('.card').count()==6
+                page.locator('a[href*="#kind="]').click()
+                page.wait_for_function("document.querySelector('#kind').value==='Canadian culture'")
+                assert page.locator('.card').count()==6
+                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
+                page.wait_for_function("document.querySelector('#kind').value==='' && document.querySelector('.card')")
                 initial = page.locator(".card").count()
                 assert initial > 5
                 page.locator("#kind").select_option("Linux")
@@ -66,7 +76,7 @@ def main():
                 page.locator(".card h2",has_text="Elephants Dream").wait_for()
                 assert page.locator("#speed").input_value()=="0.056"
                 assert page.locator(".card").count()==1
-                page.locator('a[href="./canadian-data/"]').click()
+                page.locator('.notes a[href="./canadian-data/"]').click()
                 page.locator('a[href*="ca%3A18100245"]').click()
                 page.locator('a[href*="priceatlas"]').wait_for()
                 assert page.locator('.card').count()==1

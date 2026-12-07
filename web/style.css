@@ -14,3 +14,12 @@
 .filters .checkbox{grid-column:auto;align-self:center}
 #reset{justify-self:stretch}
 @media(min-width:1001px){.filters{grid-template-columns:1.35fr 1fr 1.2fr 1fr}}
+
+#canada{margin:1rem 0;padding:1rem;background:#fff;border:1px solid var(--border);border-radius:1rem}
+#canada h2{margin:0 0 .65rem;font-size:1.2rem}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.6rem}
+.picks a{padding:.75rem 1rem;border-radius:.5rem;background:#e4f3ea;color:#174338;font-weight:700}
+.picks a:nth-child(2){background:#faf0da;color:#623b11}
+.picks a:nth-child(3){background:#eeebfc;color:#40346a}
+.picks small{display:block;font-weight:500}
+#canada details p{max-width:74ch}

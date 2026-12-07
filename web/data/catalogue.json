@@ -21,6 +21,12 @@
       "checked_at": "2026-12-06T18:45:29.607135Z"
     },
     {
+      "id": "culture",
+      "state": "ok",
+      "items": 6,
+      "checked_at": "2026-12-07T09:26:51.005021Z"
+    },
+    {
       "id": "debian-amd64",
       "state": "ok",
       "items": 3,
@@ -578,6 +584,300 @@
       "metadata_checked_at": "2026-12-06T18:45:29.607135Z",
       "infohash": "192cc0a651de95857902131fde0b58a6f007c5bb",
       "file_count": 6,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:3475_SWODA",
+      "title": "All Saints Episcopal Church, Windsor, Canada",
+      "kind": "Canadian culture",
+      "provider": "Internet Archive",
+      "source_id": "culture",
+      "source_url": "https://archive.org/details/3475_SWODA",
+      "description": "Postcard · Look at the streets around All Saints Church in Windsor, Ontario. Open the University of Windsor record for the original postcard description.",
+      "download_url": "https://archive.org/download/3475_SWODA/3475_SWODA_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 49446219,
+      "license_label": "Public Domain Mark 1.0 (archive label)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3475.tif",
+          "value": "11f9f7da08df0d5a0f07825eb9cf0f230878ac22"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3475_SWODA_images.zip",
+          "value": "e1f9fdb8efdbaf1992aca8ed455630702c434670"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3475_SWODA_meta.sqlite",
+          "value": "eebb89b991a1b2a5d5b47783b794e22f6ee0e8c0"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3475_SWODA_meta.xml",
+          "value": "63dcdbf0170bc0bf927a98d1adf2ba8d9aa548f4"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "__ia_thumb.jpg",
+          "value": "844f57bfd1adc3c25c560d23f86e390f79ee6b8f"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/3475_SWODA",
+      "checked_at": "2026-12-07T09:26:51.005964Z",
+      "metadata_checked_at": "2026-12-07T09:26:51.005964Z",
+      "infohash": "647d305485d5464820ed76bfc1b05b86f7127203",
+      "file_count": 17,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:anneofgreengables_1607_librivox",
+      "title": "Anne of Green Gables (Version 7)",
+      "kind": "Canadian culture",
+      "provider": "Internet Archive",
+      "source_id": "culture",
+      "source_url": "https://archive.org/details/anneofgreengables_1607_librivox",
+      "description": "Audiobook · Meet Anne Shirley on Prince Edward Island in Lucy Maud Montgomery’s novel. Try the first chapter on the LibriVox archive page before taking the whole recording.",
+      "download_url": "https://archive.org/download/anneofgreengables_1607_librivox/anneofgreengables_1607_librivox_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 2099775913,
+      "license_label": "Public Domain Mark 1.0 (archive label)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "__ia_thumb.jpg",
+          "value": "1a64c3b94134d83b4e175bca5979f5abd7bb6e48"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "anneofgreengables_01_montgomery_128kb.mp3",
+          "value": "1834336692026d5f5faa12fc906524e807679b67"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "anneofgreengables_02_montgomery_128kb.mp3",
+          "value": "55d6b92f13ea393bcd0bc56701ad758e87a2f006"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "anneofgreengables_03_montgomery_128kb.mp3",
+          "value": "8c2abca6057a270041159e30a8529a3a64cc515b"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "anneofgreengables_04_montgomery_128kb.mp3",
+          "value": "99618ddd548822a7bc4a51b4e853eb78cf33dbba"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/anneofgreengables_1607_librivox",
+      "checked_at": "2026-12-07T09:27:05.731124Z",
+      "metadata_checked_at": "2026-12-07T09:27:05.731124Z",
+      "infohash": "45cf2d313f5f6d202ce9892dd36563e6935740f4",
+      "file_count": 248,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:3229_SWODA",
+      "title": "Power House, Chatham, Ont., Canada",
+      "kind": "Canadian culture",
+      "provider": "Internet Archive",
+      "source_id": "culture",
+      "source_url": "https://archive.org/details/3229_SWODA",
+      "description": "Postcard · See what a power house looked like in Chatham, Ontario. Zoom in on the building in the University of Windsor scan.",
+      "download_url": "https://archive.org/download/3229_SWODA/3229_SWODA_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 48668894,
+      "license_label": "Public Domain Mark 1.0 (archive label)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3229.tif",
+          "value": "7a70fa41eeee3086928357a828463c909f58cb62"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3229_SWODA_images.zip",
+          "value": "d8082aff1a6de3fc37680a2931087b2d4c40126a"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3229_SWODA_meta.sqlite",
+          "value": "3db935c4142ae1a1b44460dadf9dda28f93593e9"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "3229_SWODA_meta.xml",
+          "value": "f03fd55c2aa7e31c9232b7013479710f1521fc05"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "__ia_thumb.jpg",
+          "value": "27e90eeb90a6f03b8dcc478c1caea547c036c467"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/3229_SWODA",
+      "checked_at": "2026-12-07T09:26:51.006767Z",
+      "metadata_checked_at": "2026-12-07T09:26:51.006767Z",
+      "infohash": "f187f406c0232f726e31e3a2337bfb6cf442787d",
+      "file_count": 17,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:2396_SWODA",
+      "title": "River Thames, Chatham, Ont. Canada",
+      "kind": "Canadian culture",
+      "provider": "Internet Archive",
+      "source_id": "culture",
+      "source_url": "https://archive.org/details/2396_SWODA",
+      "description": "Postcard · Look for the grain building and mill on opposite banks of the Thames in this Chatham view dated 1913. The University of Windsor archive suggests a possible name for the boat.",
+      "download_url": "https://archive.org/download/2396_SWODA/2396_SWODA_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 47433679,
+      "license_label": "Public Domain Mark 1.0 (archive label)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "2396.tif",
+          "value": "92788084b195bc155e9eb668af815ddd78ab4df0"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "2396_SWODA_images.zip",
+          "value": "0633b3672f63d197b0696a04c1716b46fd124c63"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "2396_SWODA_meta.sqlite",
+          "value": "4d474fe5b63e7f8fbe19d1a0fd9e9a27e6fa5685"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "2396_SWODA_meta.xml",
+          "value": "449abffcc2d15526c22c1f01016345c7770e4fe0"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "__ia_thumb.jpg",
+          "value": "51677edea2509caa8f7d389eb97ae837c392348e"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/2396_SWODA",
+      "checked_at": "2026-12-07T09:26:51.011193Z",
+      "metadata_checked_at": "2026-12-07T09:26:51.011193Z",
+      "infohash": "949344affb21ac43ad9b9a91d42ce9269980a455",
+      "file_count": 17,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:sunshinesketches_2101_librivox",
+      "title": "Sunshine Sketches of a Little Town (version 3)",
+      "kind": "Canadian culture",
+      "provider": "Internet Archive",
+      "source_id": "culture",
+      "source_url": "https://archive.org/details/sunshinesketches_2101_librivox",
+      "description": "Audiobook · Spend a day in Mariposa, Stephen Leacock’s fictional Ontario town. This LibriVox recording opens with a portrait of its hotel keeper.",
+      "download_url": "https://archive.org/download/sunshinesketches_2101_librivox/sunshinesketches_2101_librivox_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 1041858408,
+      "license_label": "Public Domain Mark 1.0 (archive label)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "SunshineSketchesLittleTown3_librivox.m4b",
+          "value": "c0b841d2b169a9e34dc3444892d3f1c92fa06efc"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "Sunshine_Sketches_2101.jpg",
+          "value": "db158a3aa50d5a4aab337a78a20cc2130b4887d8"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "Sunshine_Sketches_2101.pdf",
+          "value": "213a1e5b1cd43e05a42a896ebaa7075a848b634d"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "Sunshine_Sketches_2101_itemimage.jpg",
+          "value": "db158a3aa50d5a4aab337a78a20cc2130b4887d8"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "Sunshine_Sketches_2101_thumb.jpg",
+          "value": "9c2a8d98ff1f33b208accaa597791223c58edde0"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/sunshinesketches_2101_librivox",
+      "checked_at": "2026-12-07T09:26:51.005021Z",
+      "metadata_checked_at": "2026-12-07T09:26:51.005021Z",
+      "infohash": "9fba94e7c646c0808b3026fddebcabbcfb83ec81",
+      "file_count": 84,
+      "availability": "available",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "id": "ia:bluecastle_2406_librivox",
+      "title": "The Blue Castle",
+      "kind": "Canadian culture",
+      "provider": "Internet Archive",
+      "source_id": "culture",
+      "source_url": "https://archive.org/details/bluecastle_2406_librivox",
+      "description": "Audiobook · The same author who wrote Anne of Green Gables sets this story in Ontario. Listen to Valancy Stirling take charge of her life in this LibriVox reading.",
+      "download_url": "https://archive.org/download/bluecastle_2406_librivox/bluecastle_2406_librivox_archive.torrent",
+      "download_kind": "torrent",
+      "size_bytes": 1327982831,
+      "license_label": "Public Domain Mark 1.0 (archive label)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "checksums": [
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "BlueCastle_librivox.m4b",
+          "value": "8e26624aeacf4b89a7795e5882b6d6fd0fca66e6"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "__ia_thumb.jpg",
+          "value": "f77afadbccb085d933239f8e9a8b2deeeedda1a9"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "bluecastle_01_montgomery_128kb.mp3",
+          "value": "20eb98fd73101313492b7fcd625236cae3f905d7"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "bluecastle_02_montgomery_128kb.mp3",
+          "value": "c64ea23bfba5ea81edc38ff4ba36361dbc7621cd"
+        },
+        {
+          "algorithm": "SHA-1 (source-published)",
+          "file": "bluecastle_03_montgomery_128kb.mp3",
+          "value": "1a1125803dfd55448ad878f6ae6556a10c68a331"
+        }
+      ],
+      "checksum_url": "https://archive.org/metadata/bluecastle_2406_librivox",
+      "checked_at": "2026-12-07T09:26:51.011728Z",
+      "metadata_checked_at": "2026-12-07T09:26:51.011728Z",
+      "infohash": "10f9d45a5cf9b9afa6f0f4951b9c9dabedd4a734",
+      "file_count": 132,
       "availability": "available",
       "http_status": 200,
       "error": null

@@ -1,7 +1,7 @@
 {
   "id": "openseed",
   "title": "Open Seed",
-  "description": "Find Canadian datasets, Linux torrents, archive films and research files. Compare installer sizes, transfer times, package versions and release support with Distro Pilot.",
+  "description": "Find Canadian audiobooks, historic postcards, open films and Linux torrents alongside direct data downloads. Check sources, file sizes and transfer times.",
   "category": "projects",
   "tags": [
     "Linux",
@@ -18,7 +18,11 @@
     "dial-up",
     "Distro Pilot",
     "Linux installer comparison",
-    "Arch Linux"
+    "Arch Linux",
+    "Canadian audiobooks",
+    "LibriVox",
+    "Ontario postcards",
+    "Anne of Green Gables"
   ],
   "icon": "package-open",
   "url": "/openseed/",
@@ -27,7 +31,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Publisher files from Statistics Canada and municipal art inventories, Linux release pages, Internet Archive films and Zenodo datasets. Dated checks sample files or parse torrent metadata.",
+    "detail": "Publisher files from Statistics Canada and municipal art inventories, Linux release pages, Internet Archive films, audiobooks, postcards and Zenodo datasets. Dated checks sample files or parse torrent metadata.",
     "cadence": "Daily"
   }
 }

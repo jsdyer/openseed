@@ -27,9 +27,13 @@ function card(item) {
   const time=transferTime(item.size_bytes,Number($('speed').value));
   if(time)d.append(text('p','Ideal transfer time · '+time,'duration'));
   if(item.record_file_count>1)d.append(text('p','Whole record · '+item.record_file_count+' files · '+formatBytes(item.record_size_bytes)));
-  const lic=text('p','Licence · ');
+  const lic=text('p','Rights · ');
   lic.append(link(item.license_label,item.license_url));
   d.append(lic);
+  if(item.kind==='Canadian culture'){
+    d.append(link('Preview or choose one file at Internet Archive',item.source_url));
+    d.append(text('p','Check local rights for each file. Peers can see your IP and your client may upload. The check covers torrent metadata only.'));
+  }
   const state={available:'Download link responded',unavailable:'Download unavailable',unverified:'Download not verified'}[item.availability];
   d.append(text('p',[state,new Date(item.checked_at).toLocaleString(),item.error||(item.http_status?'HTTP '+item.http_status:'')].filter(Boolean).join(' · '),'availability '+item.availability));
   if(item.download_name)d.append(text('p','Selected file · '+item.download_name));
@@ -77,6 +81,8 @@ function fromLink() {
   if(params.has('speed'))$('speed').value=params.get('speed');
   render();
   if(selected)$('speed').scrollIntoView({block:'center'});
+  else if(params.has('kind'))$('shortcuts').scrollIntoView();
+  else if(location.hash==='#canada')$('canada').scrollIntoView();
 }
 function clearLink() {
   selected='';
@@ -114,7 +120,7 @@ try {
     $('shortcuts').append(b);
   }
   const age=(Date.now()-Date.parse(catalogue.checked_at))/86400000;
-  $('status').textContent=catalogue.items.length+' downloads · checked '+new Date(catalogue.checked_at).toLocaleString()+' · scheduled daily'+(age>3?' · This catalogue is older than expected. Check dates before downloading.':'');
+  $('status').textContent=catalogue.items.length+' downloads · last full catalogue check '+new Date(catalogue.checked_at).toLocaleString()+' · scheduled daily'+(age>3?' · This catalogue is older than expected. Check dates before downloading.':'');
   addEventListener('hashchange',fromLink);
   fromLink();
 } catch(error) {

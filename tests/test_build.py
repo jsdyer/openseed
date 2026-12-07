@@ -53,8 +53,8 @@ class BuildTests(unittest.TestCase):
         build(self.root)
         stage = self.root / 'dist'
         urls = [n.text for n in ET.parse(stage/'sitemap.xml').findall('.//{*}loc')]
-        self.assertEqual(len(urls), 5)
-        for slug in ('linux-torrents','archive-films','research-data','canadian-data'):
+        self.assertEqual(len(urls), 6)
+        for slug in ('canadian-torrents','linux-torrents','archive-films','research-data','canadian-data'):
             page = (stage/slug/'index.html').read_text()
             url = 'https://coolcode.ca/openseed/'+slug+'/'
             self.assertIn(url,urls)

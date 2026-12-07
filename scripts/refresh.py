@@ -168,11 +168,19 @@ def zenodo_items(config,limit,now):
  # Interleave searches so one topic cannot take every slot.
  return [g[i] for i in range(max(map(len,groups),default=0)) for g in groups if i<len(g)][:limit]
 
+def culture_pick(item,pick):
+ # Keep the editorial note attached to the reviewed edition and rights label.
+ if not item or item['title']!=pick['title'] or item['license_url'].rstrip('/')!='https://creativecommons.org/publicdomain/mark/1.0':
+  raise ValueError('Canadian archive edition or rights changed. Review before publication.')
+ return dict(item,kind='Canadian culture',source_id='culture',description=pick['description'],license_label='Public Domain Mark 1.0 (archive label)')
+
 def collect(config,now):
  limit=config.get('max_items_per_source',12)
  if not 1<=limit<=50:raise ValueError('max_items_per_source must be between 1 and 50')
  tasks=[(s['id'],lambda s=s:linux_items(s,limit,now)) for s in config['linux']]
  if config.get('canada'):tasks.append(('canada',lambda:canada_items(config['canada'],now)))
+ if config['archive'].get('culture'):
+  tasks.append(('culture',lambda:[culture_pick(archive_item(key,config['archive'],now),pick) for key,pick in config['archive']['culture'].items()]))
  tasks.append(('archive',lambda:[i for i in [archive_item(x,config['archive'],now) for x in config['archive']['ids']] if i]))
  tasks.append(('zenodo',lambda:zenodo_items(config['zenodo'],limit,now)))
  entries=[];sources=[]

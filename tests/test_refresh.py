@@ -9,6 +9,12 @@ def encode(v):
  if isinstance(v,list):return b'l'+b''.join(encode(x)for x in v)+b'e'
  return b'd'+b''.join(encode(k)+encode(v[k])for k in sorted(v))+b'e'
 class RefreshTests(unittest.TestCase):
+ def test_culture_requires_reviewed_edition_and_mark(self):
+  pick=dict(title='Reviewed',description='A Canadian postcard')
+  item=dict(title='Reviewed',license_url='https://creativecommons.org/publicdomain/mark/1.0/')
+  self.assertEqual(r.culture_pick(item,pick)['kind'],'Canadian culture')
+  for changed in [None,dict(item,title='Replacement'),dict(item,license_url='https://creativecommons.org/licenses/by/4.0/')]:
+   with self.assertRaises(ValueError):r.culture_pick(changed,pick)
  def test_torrent_sizes_and_infohash(self):
   info={b'name':b'linux.iso',b'length':1024,b'piece length':256,b'pieces':b'a'*80};raw=encode({b'info':info});data=r.torrent_metadata(raw)
   import hashlib

@@ -3,7 +3,7 @@
 [Browse Open Seed](https://coolcode.ca/openseed/) to find the Canadian source files behind CoolCode, official Linux torrents, openly licensed archive films and downloadable research data with source provenance and dated availability checks.
 
 <!-- coolcode:guide -->
-Pick a Linux image and open its Distro Pilot comparison. Try a 3 Gbps fibre link or dial-up and compare the same files at both speeds. Try Price Atlas to get the original grocery table and open the price charts side by side. Browse Debian live desktops or vintage films, then pick a connection speed to estimate how long a download could take. Torrent checks cover metadata. Actual transfer time depends on the connection and available peers.
+Try Anne of Green Gables or zoom in on a Chatham postcard in the [Canadian torrent guide](https://coolcode.ca/openseed/canadian-torrents/). Each original record lets you look for one file before choosing the whole torrent. Pick a Linux image and open its Distro Pilot comparison. Try a 3 Gbps fibre link or dial-up and compare the same files at both speeds. Try Price Atlas to get the original grocery table and open the price charts side by side. Browse Debian live desktops or vintage films, then pick a connection speed to estimate how long a download could take. Torrent checks cover metadata. Actual transfer time depends on the connection and available peers.
 <!-- /coolcode:guide -->
 
 ## Sources and interpretation
@@ -36,6 +36,7 @@ Edit `config/sources.json`.
 - Add Canadian files under `canada` with a unique ID, publisher, download and terms URLs, a short description and a related CoolCode view. Verify that the view uses the table. Allowlist any new download host in `scripts/refresh.py`.
 
 - Add official distribution index entries using the existing listing adapter. Include a documented licence/redistribution link and checksum filename. Add a separate adapter for a substantially different publisher format; do not silently scrape arbitrary hosts.
+- For a Canadian pick, review the item and torrent contents, then add the exact title and a short note under `archive.culture`. A missing torrent, changed title or missing Public Domain Mark stops publication for review. The mark describes the source’s assessment. Check local rights before sharing.
 - Add another Internet Archive identifier under `archive.ids`. It appears only if its metadata contains an allowlisted open licence and an actual torrent file.
 - Change `zenodo.queries`, its search row count and the allowed licence IDs. Dataset filters still apply. `max_items_per_source` limits each Linux listing and the combined Zenodo selection to 1–50 entries. Explicit archive and Canadian lists are separate.
 
@@ -49,7 +50,7 @@ python3 scripts/build.py
 
 CI tests the real saved catalogue, combined filters, safe text rendering, project subpaths and mobile layout with Chromium. `dist/` is generated and not committed. The homepage catalogue and watchdog are maintained centrally in `jsdyer/jsdyer.github.io`.
 
-The offline builder writes four searchable collection guides and a project sitemap. Record links use public IDs and an optional speed preset in URL fragments. A removed release displays a missing-record message. The main list adds twelve cards at a time and CSV covers every match. Ideal transfer time divides eight times the listed byte count by decimal bits per second. Dial-up is included for the curious.
+The offline builder writes five searchable collection guides and a project sitemap. Record links use public IDs and an optional speed preset in URL fragments. A removed release displays a missing-record message. The main list adds twelve cards at a time and CSV covers every match. Ideal transfer time divides eight times the listed byte count by decimal bits per second. Dial-up is included for the curious.
 
 ## Privacy
 
