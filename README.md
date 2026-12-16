@@ -35,7 +35,7 @@ The independent watchdog should probe `/openseed/data/catalogue.json`, field **`
 
 Edit `config/sources.json`.
 
-- Add Canadian files under `canada` with a unique ID, publisher, download and terms URLs, a short description and a related CoolCode view. Verify that the view uses the table. Allowlist any new download host in `scripts/refresh.py`.
+- Add Canadian files under `canada` with a unique ID, publisher, download and terms URLs, a short description and a related CoolCode view. Verify that the view uses the table. Allowlist any new download host in `scripts/refresh.py`. Calgary and Edmonton public art use their version 3 CSV exports. Keep each export ID aligned with its publisher page. The bounded check rejects JSON error responses even if a server reports HTTP 200.
 
 - Add official distribution index entries using the existing listing adapter. Include a documented licence/redistribution link and checksum filename. Add a separate adapter for a substantially different publisher format; do not silently scrape arbitrary hosts.
 - For a Canadian pick, review the item and torrent contents, then add the exact title and a short note under `archive.culture`. A missing torrent, changed title or missing Public Domain Mark stops publication for review. The mark describes the source’s assessment. Check local rights before sharing.

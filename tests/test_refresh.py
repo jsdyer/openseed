@@ -28,6 +28,23 @@ class RefreshTests(unittest.TestCase):
   item={'download_url':'https://archive.org/download/a/a.torrent','download_kind':'torrent'}
   with patch.object(r,'request',side_effect=r.HTTPError(item['download_url'],404,'not found',None,None)):
    self.assertEqual(r.check_download(item)['availability'],'unavailable');self.assertEqual(item['http_status'],404)
+ def test_city_art_exports_use_the_same_dataset_as_the_publisher_page(self):
+  config=json.loads((ROOT/'config/sources.json').read_text())
+  latest={i['id']:i for i in json.loads((ROOT/'web/data/catalogue.json').read_text())['items']}
+  for entry in r.canada_items(config['canada'],'test'):
+   if entry['id'] in ('ca:calgary','ca:edmonton'):
+    host,key=entry['source_url'].split('/d/')
+    self.assertEqual(entry['download_url'],f'{host}/api/v3/views/{key}/export.csv')
+    self.assertEqual(latest[entry['id']]['download_url'],entry['download_url'])
+ def test_wrong_content_is_not_reported_as_csv(self):
+  from unittest.mock import MagicMock
+  url='https://data.calgary.ca/api/v3/views/2kp2-hsy7/export.csv'
+  response=MagicMock(status=200,headers={'Content-Type':'application/json'},url=url)
+  response.read.return_value=b'{"error":true}'
+  item=dict(download_url=url,download_name='export.csv',source_id='canada')
+  with patch.object(r.OPENER,'open') as get:
+   get.return_value.__enter__.return_value=response
+   self.assertEqual(r.check_download(item)['availability'],'unverified')
  def test_partial_download_uses_full_size_and_rejects_false_zip(self):
   from unittest.mock import MagicMock
   response=MagicMock(status=206,headers={'Content-Range':'bytes 0-63/12000'})

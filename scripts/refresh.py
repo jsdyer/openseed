@@ -90,6 +90,8 @@ def canada_probe(item):
   mime=response.headers.get('Content-Type','').lower()
   if not prefix or 'html' in mime or prefix.lstrip().startswith(b'<'):
    raise ValueError('Expected a public data file')
+  if item['download_name'].endswith('.csv') and ('json' in mime or prefix.lstrip().startswith((b'{',b'['))):
+   raise ValueError('Expected CSV, received a service message')
   if item['download_name'].endswith('.zip') and not prefix.startswith(b'PK'):
    raise ValueError('Expected ZIP header')
   match=re.fullmatch(r'bytes 0-\d+/(\d+)',response.headers.get('Content-Range',''))
