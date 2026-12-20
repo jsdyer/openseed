@@ -8,6 +8,8 @@ Listen to Anne of Green Gables or zoom in on a Chatham postcard in the Canadian 
 
 [Browse Canadian audiobook and postcard torrents](https://coolcode.ca/openseed/canadian-torrents/)
 
+Use **Download type** to limit results to direct files or torrents. It works with the publisher, collection and size filters, and the CSV export uses the filtered results.
+
 ## Sources and interpretation
 
 - Canadian data pairs each publisher download with the corresponding CoolCode explorer. Statistics Canada supplies whole tables under the [Statistics Canada Open Licence](https://www.statcan.gc.ca/en/terms-conditions/open-licence). Municipal records come from the City of Calgary and Edmonton Arts Council via City of Edmonton Open Data. See the terms on each card. Artwork rights remain separate. A tool can filter or transform the table and may use another edition.

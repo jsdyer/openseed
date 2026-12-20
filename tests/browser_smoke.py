@@ -43,6 +43,14 @@ def main():
                 page.wait_for_function("document.querySelector('#kind').value==='' && document.querySelector('.card')")
                 initial = page.locator(".card").count()
                 assert initial > 5
+                page.select_option("#method","file")
+                assert page.locator('.method[data-type="file"]').count()>0
+                assert page.locator('.method[data-type="torrent"]').count()==0
+                page.select_option("#method","torrent")
+                assert page.locator('.method[data-type="torrent"]').count()>0
+                assert page.locator('.method[data-type="file"]').count()==0
+                page.locator('#reset').click()
+                assert page.locator('#method').input_value()==""
                 page.locator("#kind").select_option("Linux")
                 assert page.locator(".card").count() > 0
                 page.locator("#speed").select_option("3000")

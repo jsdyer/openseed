@@ -18,3 +18,13 @@ test('unknown sizes sort last in either direction',()=>{
  assert.deepEqual(orderItems(rows,'small').map(r=>r.size_bytes),[0,2,null]);
  assert.deepEqual(orderItems(rows,'large').map(r=>r.size_bytes),[2,0,null]);
 });
+
+test('download type narrows the collection without changing the source list',()=>{
+  const direct={kind:'Research data',download_kind:'file',size_bytes:300};
+  const torrent={kind:'Research data',download_kind:'torrent',size_bytes:400};
+  const rows=[direct,torrent,{kind:'Other',download_kind:'file'}];
+  assert.deepEqual(filterItems(rows,{method:'file',kind:'Research data'}),[direct]);
+  assert.deepEqual(filterItems(rows,{method:'torrent'}),[torrent]);
+  assert.deepEqual(filterItems(rows,{method:'torrent',maxGB:'0'}),[]);
+  assert.equal(filterItems(rows,{}).length,3);
+});

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 106">
+ <title>Illustrated covers for an audiobook, a historical postcard and an animated film</title>
+ <defs>
+  <pattern id="perfs" patternUnits="userSpaceOnUse" width="15" height="11"><rect x="3" y="3" width="8" height="5" rx="1" fill="#fff7e5"/></pattern>
+  <pattern id="windows" patternUnits="userSpaceOnUse" width="9" height="8"><rect width="6" height="6" fill="#335441"/></pattern>
+  <g id="pine"><path d="M0 0l-10 25h5l-9 19h9l-11 18h32L6 44h8L5 25h6Z"/></g>
+  <g id="spoke"><rect x="-6" y="11" width="12" height="16" rx="5" fill="#40336f"/></g>
+ </defs>
+ <g>
+  <path fill="#104939" d="M0 0h150v106H0Z"/>
+  <rect x="3" y="4" width="144" height="98" rx="4" fill="#f5e6ba" stroke="#173b2c" stroke-width="2"/>
+  <path d="M8 9h134v86H8Z" fill="#ffd18e"/>
+  <circle cx="91" cy="38" r="24" fill="#fff5c1"/>
+  <path d="M8 60Q38 37 70 54T142 43V96H8" fill="#84a74e"/>
+  <g fill="#29664b"><use href="#pine" x="122" y="22"/><use href="#pine" x="106" y="30"/><use href="#pine" x="36" y="24"/></g>
+  <path fill="#fff6d4" d="M47 73V50l13-14 13 13h28v25Z"/>
+  <path fill="#145642" d="M43 51l17-20h32l15 21H73L60 39 48 52Z"/>
+  <path d="M57 44h6v8h-6zm-1 14h8v16h-8zm21-1h17v8H77" fill="url(#windows)"/>
+  <path d="M8 68q38-6 77 5l57-7v31H8" fill="#47824a"/>
+  <path d="M57 73q26 7 4 11T43 97H25q4-9 28-13t4-11" fill="#f7e4a9"/>
+  <path d="M17 5v96" stroke="#1b5742" stroke-width="10"/>
+  <path d="M11 4v98M20 5v97" stroke="#e6d3a0" stroke-width="1.3"/>
+  <g fill="none" stroke="#ffdda3" stroke-linecap="round">
+   <path d="M115 87v-6a10 10 0 0 1 20 0v6" stroke-width="3"/>
+   <path d="M117 82v6m16-6v6" stroke-width="5"/>
+  </g>
+ </g>
+ <g transform="translate(150)">
+  <path fill="#fff6d9" d="M0 0h150v106H0Z"/>
+  <path fill="#9ed4d5" d="M5 6H145V98H5Z"/>
+  <path fill="#e4eee1" d="M8 29q10-14 23-10 11-13 20 1 10 0 15 9ZM88 37q13-14 20-6 9-10 17 6Z"/>
+  <path d="M5 50q13-15 26-6 12-7 14 2 8-6 21 4 16-3 30 0 38-20 49-9v21H5Z" fill="#608775"/>
+  <path fill="#39717c" d="M5 54h140v44H5Z"/>
+  <path d="M6 60h93M20 69H8m110-5h23M49 86h75m-108 5h67m31 1h18" stroke="#a5c9b1" stroke-width="2"/>
+  <path d="M22 61h99l-11 13H38Z" fill="#173748"/>
+  <path fill="#fcf1c5" d="M31 58h80v5H31ZM48 57V42h46v15Z"/>
+  <path d="M44 41h55M32 57h79" stroke="#c35533" stroke-width="4"/>
+  <path d="M53 49h35" stroke="#274352" stroke-width="7" stroke-dasharray="5 4"/>
+  <path d="M67 39V21h8v18" fill="#353941"/>
+  <path d="M42 76h69" stroke="#f2ecd7" stroke-width="2"/>
+  <g transform="rotate(12 122 22)">
+   <rect x="111" y="8" width="24" height="29" fill="#bd5038" stroke="#f5eee1" stroke-dasharray="3 1" stroke-width="4"/>
+   <path fill="#ffd893" d="m123 13 2 7 6-3-2 6 3 2-8 3-1 5-1-5-8-3 3-2-2-6 6 3Z"/>
+   <path d="M94 17q7-4 16 0t16 1M94 21q7-4 16 0t16 1M94 25q7-4 16 0t16 1" stroke="#293d45" fill="none"/>
+  </g>
+ </g>
+ <g transform="translate(300)">
+  <path fill="#261f42" d="M0 0h150v106H0Z"/>
+  <path fill="url(#perfs)" d="M0 0h150v11H0zm0 95h150v11H0Z"/>
+  <path fill="#7761c0" d="M4 12h142v80H4Z"/>
+  <path fill="#b7a1f8" d="m4 63 93-39v56L4 86Z"/>
+  <path fill="#fed488" d="m15 30 36 22-36 21Z"/>
+  <path d="M16 24h28m-17 55h28" stroke="#e1d5ff" stroke-width="2"/>
+  <g transform="translate(100 52) rotate(12)">
+   <circle r="36" fill="#302759"/><circle r="32" fill="#e9ddff"/>
+   <use href="#spoke"/><use href="#spoke" transform="rotate(60)"/><use href="#spoke" transform="rotate(120)"/><use href="#spoke" transform="rotate(180)"/><use href="#spoke" transform="rotate(240)"/><use href="#spoke" transform="rotate(300)"/>
+   <circle r="6" fill="#302759"/>
+  </g>
+ </g>
+</svg>

@@ -1,4 +1,4 @@
-import {comparisonLink,safeLink,formatBytes,filterItems,validateCatalogue,csv,transferTime,orderItems} from './model.mjs';
+import {comparisonLink,safeLink,formatBytes,filterItems,validateCatalogue,csv,transferTime,orderItems} from './model.mjs?v=shelf';
 const $=id=>document.getElementById(id);
 const pageSize=12;
 let catalogue=null,visible=[],limit=pageSize,selected='';
@@ -17,12 +17,14 @@ function link(label,url,className) {
 }
 function card(item) {
   const a=text('article','','card');
-  a.append(text('div',item.kind+' · '+item.provider,'kind'),text('h2',item.title),text('p',item.description,'description'));
+  const torrent=item.download_kind==='torrent';
+  const method=text('span',torrent?'Torrent':'Direct file','method');
+  method.dataset.type=item.download_kind;
+  a.append(method,text('div',item.kind+' · '+item.provider,'kind'),text('h2',item.title),text('p',item.description,'description'));
   if(item.related_url)a.append(link(item.related_label+' →',item.related_url,'related'));
   const comparison=comparisonLink(item,$('speed').value);
   if(comparison)a.append(link('Compare this image, packages and support in Distro Pilot →',comparison,'related'));
   const d=text('div','','details');
-  const torrent=item.download_kind==='torrent';
   d.append(text('p',formatBytes(item.size_bytes)+' · '+(torrent?(item.file_count??'?')+' payload file(s)':'selected file')));
   const time=transferTime(item.size_bytes,Number($('speed').value));
   if(time)d.append(text('p','Ideal transfer time · '+time,'duration'));
@@ -56,7 +58,7 @@ function render() {
   if(!catalogue)return;
   const query=$('query').value.trim();
   const items=selected?catalogue.items.filter(i=>i.id===selected):catalogue.items;
-  visible=orderItems(filterItems(items,{query,kind:$('kind').value,provider:$('provider').value,availableOnly:$('available').checked,maxGB:$('max-size').value}),$('order').value);
+  visible=orderItems(filterItems(items,{query,method:$('method').value,kind:$('kind').value,provider:$('provider').value,availableOnly:$('available').checked,maxGB:$('max-size').value}),$('order').value);
   $('timing').hidden=!$('speed').value;
   $('count').textContent=visible.length+' of '+catalogue.items.length+' downloads · '+visible.filter(i=>i.availability==='available').length+' responded at last check';
   $('results').replaceChildren(...visible.slice(0,limit).map(card));
@@ -68,7 +70,7 @@ function render() {
   for(const button of $('shortcuts').children)button.setAttribute('aria-pressed',String(!selected&&button.dataset.kind===$('kind').value));
 }
 function reset() {
-  for(const id of ['query','kind','provider','max-size','order'])$(id).value='';
+  for(const id of ['query','kind','method','provider','max-size','order'])$(id).value='';
   $('available').checked=false;
   selected='';
   limit=pageSize;
@@ -80,7 +82,7 @@ function fromLink() {
   selected=params.get('item')||'';
   if(params.has('speed'))$('speed').value=params.get('speed');
   render();
-  if(selected)$('speed').scrollIntoView({block:'center'});
+  if(selected)$('count').scrollIntoView({block:'center'});
   else if(params.has('kind'))$('shortcuts').scrollIntoView();
   else if(location.hash==='#canada')$('canada').scrollIntoView();
 }
@@ -88,7 +90,7 @@ function clearLink() {
   selected='';
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);
 }
-for(const id of ['query','kind','provider','available','max-size','order','speed'])$(id).addEventListener('input',()=>{
+for(const id of ['query','kind','method','provider','available','max-size','order','speed'])$(id).addEventListener('input',()=>{
   if(!['order','speed'].includes(id)){clearLink();limit=pageSize;}
   if(id==='speed' && selected)history.replaceState(null,'','#item='+encodeURIComponent(selected)+'&speed='+$('speed').value);
   render();
