@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Collect public metadata and bounded download checks. Never download media/ISOs."""
-import argparse, concurrent.futures, hashlib, html, json, re, sys, tempfile
+import argparse, concurrent.futures, hashlib, html, json, re, sys, tempfile, time
+from http.client import IncompleteRead
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, quote, urlencode
 from urllib.request import Request, build_opener, HTTPRedirectHandler
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 ROOT=Path(__file__).resolve().parents[1]
 UA='CoolCode-OpenSeed/1.0 (+https://coolcode.ca/openseed/)'
 ALLOWED=('ubuntu.com','debian.org','archlinux.org','pkgbuild.com','archive.org','zenodo.org','www150.statcan.gc.ca','data.edmonton.ca','data.calgary.ca')
@@ -25,7 +26,20 @@ def request(url,cap=4_000_000,probe=False):
   body=r.read(1 if probe else cap+1)
   if len(body)>cap:raise ValueError('Metadata exceeds the bounded response size')
   return body,r.status,r.headers.get('Content-Type','')
-def json_get(url):return json.loads(request(url)[0])
+def json_get(url):
+ # Only retry public metadata. Keep file availability probes single-shot.
+ try:
+  body=request(url)[0]
+ except (TimeoutError,ConnectionResetError,IncompleteRead,URLError) as exc:
+  if isinstance(exc,HTTPError):
+   if exc.code not in (502,503,504) or 'Retry-After' in (exc.headers or {}):raise
+   exc.close()
+  elif isinstance(exc,URLError) and not isinstance(exc.reason,(TimeoutError,ConnectionResetError)):
+   raise
+  print(f"Retrying interrupted metadata read from {urlsplit(url).hostname}",flush=True)
+  time.sleep(2)
+  body=request(url)[0]
+ return json.loads(body)
 class Links(HTMLParser):
  def __init__(self):super().__init__();self.urls=[]
  def handle_starttag(self,tag,attrs):

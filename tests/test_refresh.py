@@ -9,6 +9,25 @@ def encode(v):
  if isinstance(v,list):return b'l'+b''.join(encode(x)for x in v)+b'e'
  return b'd'+b''.join(encode(k)+encode(v[k])for k in sorted(v))+b'e'
 class RefreshTests(unittest.TestCase):
+ @patch.object(r.time,'sleep')
+ def test_metadata_get_retries_once_on_transient_reads_only(self,sleep):
+  url='https://zenodo.org/api/records/'
+  ok=(b'{"hits":[]}',200,'application/json')
+  for error in (TimeoutError(),r.URLError(ConnectionResetError()),r.IncompleteRead(b'{'),r.HTTPError(url,503,'unavailable',{},None)):
+   with patch.object(r,'request',side_effect=[error,ok]) as get:
+    self.assertEqual(r.json_get(url),{'hits':[]})
+    self.assertEqual(get.call_count,2)
+    self.assertTrue(all(call.args==(url,) for call in get.call_args_list))
+  with patch.object(r,'request',side_effect=TimeoutError()) as get:
+   with self.assertRaises(TimeoutError):r.json_get(url)
+   self.assertEqual(get.call_count,2)
+  for failure in (r.HTTPError(url,403,'denied',{},None),r.HTTPError(url,429,'quota',{},None),
+                  r.HTTPError(url,503,'wait',{'Retry-After':'120'},None),r.URLError('refused'),
+                  (b'broken JSON',200,'application/json'),ValueError('oversize')):
+   with patch.object(r,'request',side_effect=[failure,ok]) as get:
+    with self.assertRaises((r.URLError,ValueError)):r.json_get(url)
+    self.assertEqual(get.call_count,1)
+  self.assertEqual(sleep.call_count,5)
  def test_culture_requires_reviewed_edition_and_mark(self):
   pick=dict(title='Reviewed',description='A Canadian postcard')
   item=dict(title='Reviewed',license_url='https://creativecommons.org/publicdomain/mark/1.0/')

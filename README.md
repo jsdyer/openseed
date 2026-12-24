@@ -31,6 +31,8 @@ To add another family, collect its Linux metadata as documented below. In Distro
 
 All requests are HTTPS to explicit source-domain families. Redirects are checked against the same allowlist. A source metadata failure preserves the prior complete catalogue and fails the refresh; it cannot publish an empty successful edition. Successful source collection can report unavailable individual downloads. `web/data/catalogue.json` contains `checked_at`, individual check dates, source counts and availability states. Source data is committed only after unit, build and browser checks succeed, before Pages deployment. Publication workflows are serialized and scheduled/manual runs check out current `main`.
 
+The collector retries a Zenodo or Internet Archive JSON request once after two seconds for a timeout, interrupted connection or HTTP 502, 503 or 504. It honours explicit waiting instructions by ending the refresh. Rate limits, access refusals, invalid metadata and file availability checks receive no retry.
+
 The independent watchdog should probe `/openseed/data/catalogue.json`, field **`checked_at`**, with a 72-hour freshness threshold and dispatch `.github/workflows/pages.yml`. The generated weekly `schedule-guard.yml` allowlists that collector and itself; it is not a replacement for freshness monitoring. No API keys are needed.
 
 ## Expand or customize
