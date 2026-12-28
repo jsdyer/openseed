@@ -32,7 +32,7 @@ def json_get(url):
   body=request(url)[0]
  except (TimeoutError,ConnectionResetError,IncompleteRead,URLError) as exc:
   if isinstance(exc,HTTPError):
-   if exc.code not in (502,503,504) or 'Retry-After' in (exc.headers or {}):raise
+   if exc.code not in (500,502,503,504) or 'Retry-After' in (exc.headers or {}):raise
    exc.close()
   elif isinstance(exc,URLError) and not isinstance(exc.reason,(TimeoutError,ConnectionResetError)):
    raise
@@ -172,7 +172,7 @@ def zenodo_items(config,limit,now):
  groups=[];seen=set()
  for query in config['queries']:
   out=[];groups.append(out)
-  obj=json_get('https://zenodo.org/api/records/?'+urlencode({'q':query,'size':config['rows'],'sort':'mostdownloaded'}))
+  obj=json_get('https://zenodo.org/api/records?'+urlencode({'q':query,'size':config['rows'],'sort':'mostdownloaded'}))
   for record in obj.get('hits',{}).get('hits',[]):
    meta=record.get('metadata',{});lic=(meta.get('license') or {}).get('id');files=record.get('files',[])
    if str(record.get('id')) in seen or meta.get('access_right')!='open' or meta.get('resource_type',{}).get('type')!='dataset' or lic not in config['open_license_ids'] or not files:continue

@@ -13,7 +13,7 @@ class RefreshTests(unittest.TestCase):
  def test_metadata_get_retries_once_on_transient_reads_only(self,sleep):
   url='https://zenodo.org/api/records/'
   ok=(b'{"hits":[]}',200,'application/json')
-  for error in (TimeoutError(),r.URLError(ConnectionResetError()),r.IncompleteRead(b'{'),r.HTTPError(url,503,'unavailable',{},None)):
+  for error in (TimeoutError(),r.URLError(ConnectionResetError()),r.IncompleteRead(b'{'),r.HTTPError(url,500,'internal',{},None),r.HTTPError(url,503,'unavailable',{},None)):
    with patch.object(r,'request',side_effect=[error,ok]) as get:
     self.assertEqual(r.json_get(url),{'hits':[]})
     self.assertEqual(get.call_count,2)
@@ -22,12 +22,25 @@ class RefreshTests(unittest.TestCase):
    with self.assertRaises(TimeoutError):r.json_get(url)
    self.assertEqual(get.call_count,2)
   for failure in (r.HTTPError(url,403,'denied',{},None),r.HTTPError(url,429,'quota',{},None),
-                  r.HTTPError(url,503,'wait',{'Retry-After':'120'},None),r.URLError('refused'),
+                  r.HTTPError(url,500,'wait',{'Retry-After':'60'},None),r.HTTPError(url,503,'wait',{'Retry-After':'120'},None),r.URLError('refused'),
                   (b'broken JSON',200,'application/json'),ValueError('oversize')):
    with patch.object(r,'request',side_effect=[failure,ok]) as get:
     with self.assertRaises((r.URLError,ValueError)):r.json_get(url)
     self.assertEqual(get.call_count,1)
-  self.assertEqual(sleep.call_count,5)
+  self.assertEqual(sleep.call_count,6)
+ @patch.object(r.time,'sleep')
+ def test_persistent_server_error_preserves_failure(self,sleep):
+  url='https://zenodo.org/api/records?q=Canada'
+  with patch.object(r,'request',side_effect=r.HTTPError(url,500,'internal',{},None)) as get:
+   with self.assertRaises(r.HTTPError) as exc:r.json_get(url)
+   self.assertEqual(exc.exception.code,500)
+   self.assertEqual(get.call_count,2)
+  sleep.assert_called_once_with(2)
+ def test_zenodo_queries_use_direct_api_and_keep_ranking(self):
+  config={'queries':['bird migration'],'rows':12}
+  with patch.object(r,'json_get',return_value={'hits':{'hits':[]}}) as get:
+   self.assertEqual(r.zenodo_items(config,12,'now'),[])
+   get.assert_called_once_with('https://zenodo.org/api/records?q=bird+migration&size=12&sort=mostdownloaded')
  def test_culture_requires_reviewed_edition_and_mark(self):
   pick=dict(title='Reviewed',description='A Canadian postcard')
   item=dict(title='Reviewed',license_url='https://creativecommons.org/publicdomain/mark/1.0/')
